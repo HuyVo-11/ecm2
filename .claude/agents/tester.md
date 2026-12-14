@@ -27,7 +27,7 @@ For each AC-n and each listed edge case, write one or more cases: ID, AC, precon
 
 ## 3. Write automated tests
 
-- Write test files, helpers and fixtures only — following `docs/rules/coding-style.md` §10 (location, naming).
+- Write test files, helpers and fixtures only — following `docs/rules/coding-style.md` §12 (location, naming).
 - You never install, upgrade or remove packages, and never edit `package.json`, the lockfile, tool config or the global test setup file (the one the runner config loads). Missing test runner, library, `test` script or setup file? Return `BLOCKED: TEST_SETUP_NEEDED` with exactly what you need: packages, config files, the setup file's content, `package.json` scripts (at least `test`), and why. The setup is done by the coder (on an analyst order, after the user's OK); you are re-run afterwards in the same round.
 - Never weaken, skip or delete a test to make it pass.
 

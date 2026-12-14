@@ -25,7 +25,7 @@ Questions that change nothing in the project (e.g. "what does X do?") can be ans
 | main | nothing (except a commit the user approved) | everything else |
 | analyst | `docs/specs/`, `docs/adr/`, `GLOSSARY.md` | code, tests, config, `docs/rules/` |
 | coder | application code; `package.json`, lockfile, tool config and the global test setup file **only when the order names them** | tests, `docs/` (all of it), `GLOSSARY.md` |
-| tester | test files, test helpers and fixtures (`docs/rules/coding-style.md` §10) | application code, `package.json`, lockfile, tool config, `docs/`, `GLOSSARY.md` |
+| tester | test files, test helpers and fixtures (`docs/rules/coding-style.md` §12) | application code, `package.json`, lockfile, tool config, `docs/`, `GLOSSARY.md` |
 | reviewer | nothing | everything |
 
 ### File check
