@@ -24,7 +24,7 @@ tránh câu chung chung ("Code phải sạch").
 | State management | TODO | — |
 | Data fetching / API | TODO | — |
 | Styling | Plain CSS files (`App.css`, `index.css`) — TODO: keep, or CSS Modules / Tailwind / …? | in use |
-| Testing | TODO (tester sets up e.g. Vitest + React Testing Library if not chosen) | — |
+| Testing | TODO — not chosen yet. The analyst decides it (ADR, with the user's OK); the coder installs it on an analyst order. The tester never installs anything. | — |
 
 Do not add a new library for a concern listed here without it being decided in this file or an ADR in `docs/adr/`.
 
