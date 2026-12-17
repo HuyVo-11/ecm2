@@ -31,9 +31,9 @@ reviewer đọc để đánh giá. Viết mỗi rule thành một câu ngắn, k
 | Icons | `lucide-react` or custom Figma SVGs — TODO: ADR when first needed | — |
 | i18n | `react-i18next`; languages: Vietnamese (default) + English | decided, not installed |
 | Formatter | None (no Prettier); format by hand per `coding-style.md` §2 | decided |
-| Testing | Not chosen yet. The analyst decides it (ADR, with the user's OK); the coder installs it on an analyst order. The tester never installs anything. | — |
+| Testing | Not chosen yet. The main agent decides it (ADR, with the user's OK); the coder installs it on a main-agent order. The tester never installs anything. | — |
 
-Do not add a new library for a concern listed here without it being decided in this file or an ADR in `docs/adr/`. "Decided, not installed" libraries are installed by the coder only when an analyst order names them.
+Do not add a new library for a concern listed here without it being decided in this file or an ADR in `docs/adr/`. "Decided, not installed" libraries are installed by the coder only when a main-agent order names them.
 
 ## Folder structure
 
