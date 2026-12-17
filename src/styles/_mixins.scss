@@ -2,6 +2,9 @@
 @use 'sass:map';
 @use 'sass:math';
 @use 'breakpoints' as *;
+@use 'colors' as *;
+@use 'radius' as *;
+@use 'shadow' as *;
 @use 'spacing' as *;
 @use 'typography' as *;
 
@@ -33,6 +36,31 @@
   max-width: calc(#{$container-width} + 2 * #{$container-padding});
   margin-inline: auto;
   padding-inline: $container-padding;
+}
+
+// White box of every popup. The border is an outline drawn inside the edge, as in Figma, so it
+// takes no room from the content and no row background covers it.
+@mixin popup-surface($radius) {
+  background: $white;
+  border-radius: $radius;
+  box-shadow: $shadow-dropdown;
+  outline: 1px solid $gray-100;
+  outline-offset: -1px;
+}
+
+// One row of a popup list: a link or a button.
+@mixin menu-row {
+  display: flex;
+  gap: $space-8;
+  align-items: center;
+  width: 100%;
+  min-height: 36px;
+  padding: $space-8 $space-16;
+
+  @include text(body-sm);
+
+  color: $gray-600;
+  text-align: start;
 }
 
 @mixin tablet {

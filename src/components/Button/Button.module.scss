@@ -1,0 +1,46 @@
+@use '@/styles' as *;
+
+.button {
+  display: inline-flex;
+  gap: $space-8;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding-inline: $space-24;
+
+  @include text(heading-05);
+
+  text-align: center;
+  border-radius: $radius-xs;
+
+  &.isPrimary {
+    color: $white;
+    background: $primary-500;
+
+    &:hover {
+      background: $primary-600;
+    }
+  }
+
+  &.isOutlined {
+    color: $primary-500;
+    box-shadow: inset 0 0 0 2px $primary-100;
+
+    &:hover {
+      background: $primary-50;
+    }
+  }
+
+  &.isWarning {
+    color: $gray-900;
+    background: $warning-500;
+
+    &:hover {
+      background: $warning-400;
+    }
+
+    &:focus-visible {
+      outline-color: $white;
+    }
+  }
+}

@@ -1,0 +1,106 @@
+@use '@/styles' as *;
+
+// The side columns keep the content centered and clear of the close button
+.bar {
+  display: grid;
+  grid-template-columns: minmax($space-32, 1fr) minmax(0, $container-width) minmax($space-32, 1fr);
+  align-items: center;
+  min-height: 80px;
+  padding: $space-12 $space-24;
+  color: $white;
+  background: $gray-900;
+
+  @include tablet {
+    column-gap: $space-16;
+  }
+
+  @include desktop {
+    grid-template-columns: 1fr minmax(0, $container-width) 1fr;
+    column-gap: $space-24;
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  grid-column: 2;
+  gap: $space-8;
+  align-items: center;
+
+  @include tablet {
+    flex-direction: row;
+    gap: $space-16;
+    justify-content: space-between;
+  }
+}
+
+.event {
+  display: none;
+
+  @include text(heading-03);
+
+  @include tablet {
+    display: flex;
+    gap: $space-12;
+    align-items: center;
+  }
+}
+
+.eventTag {
+  padding: $space-6 $space-10;
+
+  @include text(body-xl, 600);
+
+  color: $gray-900;
+  background: $warning-300;
+  transform: rotate(-3deg);
+}
+
+.offer {
+  display: flex;
+  gap: $space-8;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.upTo {
+  @include text(body-sm, 500);
+}
+
+.percent {
+  @include text(heading-01);
+
+  color: $warning-500;
+
+  @include tablet {
+    @include text(display-04);
+  }
+}
+
+.off {
+  @include text(body-xl, 600);
+}
+
+.close {
+  display: flex;
+  grid-column: 3;
+  place-self: start end;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: $gray-800;
+  border-radius: $radius-xs;
+
+  @include tablet {
+    align-self: center;
+  }
+
+  &:hover {
+    background: $gray-700;
+  }
+
+  &:focus-visible {
+    outline-color: $white;
+  }
+}

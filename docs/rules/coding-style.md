@@ -92,12 +92,13 @@ No formatter is used; match the existing code by hand:
 - `heading-01` … `heading-05` (`heading-04`, `heading-05` uppercase)
 - `label-01` … `label-05` (uppercase)
 - `body-xxl`, `body-xl`, `body-lg`, `body-md`, `body-sm`, `body-tiny`, `body-xs`, each with weight `400`, `500` or `600` — except `body-xxl`, which has only `400`.
+- `logo`, for the site name in the logo only
 6.3.3. Text is styled only with the mixin `@include text(<style>)` or `@include text(<body-style>, <weight>)`. Do not set `font-size`, `font-weight`, `line-height`, `letter-spacing` or `font-family` directly in component styles.
 6.3.4. Font size, line height and letter spacing of each style are defined once in `_typography.scss`, taken from Figma. Values: the Typography table in `docs/specs/0001-project-foundation.md`.
 
 ### 6.4 Units and values
 
-6.4.1. Font sizes and spacing use `rem` through tokens (`$space-*`, on a 4px scale); borders use `px`. No magic numbers for spacing, radii, shadows or z-index — use `$space-*`, `$radius-*`, `$shadow-*`, `$z-*` tokens.
+6.4.1. Font sizes and spacing use `rem` through tokens (`$space-*`, on a 4px scale plus 6, 10 and 14 for Figma controls); borders use `px`. No magic numbers for spacing, radii, shadows or z-index — use `$space-*`, `$radius-*`, `$shadow-*`, `$z-*` tokens.
 6.4.2. No `!important`.
 6.4.3. Media queries only through the breakpoint mixins (§7); no raw `@media (min-width: …)`.
 6.4.4. No `padding` value above 50px on any side, at any screen size, so layouts do not break on narrow screens. Larger offsets in the design are built with `max-width` + auto margins, `gap` or Grid / Flexbox.
@@ -105,7 +106,7 @@ No formatter is used; match the existing code by hand:
 ### 6.5 Selectors
 
 6.5.1. No ID selectors and no tag selectors in module files (`div`, `span`, `a`) — style classes.
-6.5.2. `&` is used only for pseudo-classes / pseudo-elements and modifier classes (`&:hover`, `&::before`, `&.isActive`); no `&-suffix` class building.
+6.5.2. `&` is used only for pseudo-classes / pseudo-elements, modifier classes and ARIA state attributes (`&:hover`, `&::before`, `&.isActive`, `&[aria-expanded='true']`); no `&-suffix` class building.
 6.5.3. Nesting depth at most 6 levels.
 6.5.4. Class names describe the role, not the look: `.price`, `.title`, not `.redText`, `.bigBox`.
 
@@ -132,7 +133,7 @@ No formatter is used; match the existing code by hand:
 
 ### 6.9 Icons
 
-6.9.1. TODO: not decided — `lucide-react` or custom SVG icons from Figma. Decided by an ADR when first needed; until then do not add an icon library.
+6.9.1. Icons come from `@phosphor-icons/react` (ADR 0001), imported one by one. Shapes that are not in that set (logo, flags) are custom SVG components. Do not add another icon library.
 
 ## 7. Responsive
 

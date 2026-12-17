@@ -4,14 +4,20 @@ import HomePage from '@/pages/home/HomePage'
 
 import AppLayout from './AppLayout/AppLayout'
 import {
+  AboutPage,
   AccountPage,
   CartPage,
   CategoryPage,
   CheckoutPage,
+  ComparePage,
+  HelpPage,
   NotFoundPage,
   ProductDetailPage,
   ProductsPage,
   SearchPage,
+  SupportPage,
+  TrackOrderPage,
+  WishlistPage,
 } from './lazyPages'
 import PageError from './PageError/PageError'
 
@@ -37,6 +43,12 @@ export const router = createBrowserRouter([
           { path: '/cart', element: <CartPage /> },
           { path: '/checkout', element: <CheckoutPage /> },
           { path: '/account', element: <AccountPage /> },
+          { path: '/track-order', element: <TrackOrderPage /> },
+          { path: '/compare', element: <ComparePage /> },
+          { path: '/wishlist', element: <WishlistPage /> },
+          { path: '/support', element: <SupportPage /> },
+          { path: '/help', element: <HelpPage /> },
+          { path: '/about', element: <AboutPage /> },
           { path: '*', element: <NotFoundPage /> },
         ],
       },

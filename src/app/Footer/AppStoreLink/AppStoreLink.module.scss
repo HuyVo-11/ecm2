@@ -1,0 +1,40 @@
+@use '@/styles' as *;
+
+.link {
+  display: flex;
+  gap: $space-16;
+  align-items: center;
+  width: 176px;
+  padding: $space-16 $space-20;
+  color: $white;
+  background: $gray-800;
+  border-radius: $radius-sm;
+
+  &:hover {
+    background: $gray-700;
+  }
+
+  &:focus-visible {
+    outline-color: $white;
+  }
+}
+
+.icon {
+  flex-shrink: 0;
+}
+
+.texts {
+  display: flex;
+  flex-direction: column;
+  gap: $space-4;
+}
+
+.hint {
+  @include text(body-xs);
+}
+
+.name {
+  @include text(body-sm, 600);
+
+  white-space: nowrap;
+}

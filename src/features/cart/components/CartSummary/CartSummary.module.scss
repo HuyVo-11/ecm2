@@ -1,0 +1,56 @@
+@use '@/styles' as *;
+
+.cartSummary {
+  display: flex;
+  flex-direction: column;
+  gap: $space-20;
+  padding-bottom: $space-24;
+}
+
+.title {
+  padding: $space-16 $space-24;
+  border-bottom: 1px solid $gray-100;
+
+  @include text(body-md, 600);
+}
+
+.count {
+  @include text(body-md);
+
+  color: $gray-600;
+}
+
+.empty {
+  padding-inline: $space-24;
+
+  @include text(body-sm);
+
+  color: $gray-600;
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: $space-16;
+  padding-inline: $space-24;
+}
+
+.subtotal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-8;
+  justify-content: space-between;
+  padding: $space-20 $space-24 0;
+  border-top: 1px solid $gray-100;
+
+  @include text(body-sm);
+
+  color: $gray-700;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: $space-12;
+  padding-inline: $space-24;
+}

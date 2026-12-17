@@ -1,6 +1,7 @@
 import { Suspense } from 'react'
 import { Outlet, useMatches } from 'react-router'
 
+import AnnouncementBar from '../AnnouncementBar/AnnouncementBar'
 import Footer from '../Footer/Footer'
 import Header from '../Header/Header'
 import PageLoading from '../PageLoading/PageLoading'
@@ -12,6 +13,7 @@ export default function AppLayout() {
 
   return (
     <div className={styles.layout}>
+      <AnnouncementBar />
       <Header />
       <main className={styles.main}>
         {/* Navigations are transitions: without a new key, React keeps the old page on screen

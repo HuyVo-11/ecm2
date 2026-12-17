@@ -1,0 +1,28 @@
+@use '@/styles' as *;
+
+.categoryMenu {
+  &:focus-visible {
+    outline-offset: -2px;
+  }
+}
+
+.empty {
+  padding: $space-8 $space-16;
+
+  @include text(body-sm);
+
+  color: $gray-600;
+}
+
+.name {
+  flex-grow: 1;
+}
+
+.caret {
+  display: none;
+  flex-shrink: 0;
+
+  @include desktop {
+    display: block;
+  }
+}

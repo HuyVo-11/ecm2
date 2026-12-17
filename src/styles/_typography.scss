@@ -4,6 +4,7 @@ $font-family: 'Public Sans Variable', sans-serif;
 // `size` and `line` are the Figma px values; the mixin outputs them in rem.
 // The first weight of a style is the one used when no weight is given.
 $text-styles: (
+  'logo': (size: 32, line: 40, weights: (700,), spacing: -0.02em),
   'display-01': (size: 64, line: 72, weights: (600,)),
   'display-02': (size: 56, line: 64, weights: (600,)),
   'display-03': (size: 48, line: 56, weights: (600,)),

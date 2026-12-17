@@ -1,0 +1,43 @@
+@use '@/styles' as *;
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: $space-24;
+  min-height: 384px;
+  padding: $space-32;
+  text-align: center;
+  background: $warning-200;
+  border-radius: $radius-md;
+}
+
+.image {
+  width: 248px;
+  height: 96px;
+}
+
+.title {
+  @include text(heading-02);
+
+  color: $gray-900;
+}
+
+.text {
+  margin-block: $space-4 $space-8;
+
+  @include text(body-md);
+
+  color: $gray-700;
+}
+
+.startingPrice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-8;
+  align-items: center;
+  justify-content: center;
+
+  @include text(body-sm);
+
+  color: $gray-700;
+}

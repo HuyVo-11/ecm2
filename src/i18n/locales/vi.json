@@ -1,22 +1,139 @@
 {
+  "common": { "shopNow": "Mua ngay" },
   "home": { "title": "Trang chủ" },
   "products": { "title": "Sản phẩm" },
   "category": { "title": "Danh mục" },
   "productDetail": { "title": "Chi tiết sản phẩm" },
   "search": { "title": "Tìm kiếm" },
-  "cart": { "title": "Giỏ hàng" },
+  "cart": {
+    "title": "Giỏ hàng",
+    "summary": {
+      "title": "Giỏ hàng",
+      "quantity": "{{quantity}} x",
+      "remove": "Xóa {{name}} khỏi giỏ hàng",
+      "subtotal": "Tạm tính:",
+      "checkout": "Thanh toán ngay",
+      "viewCart": "Xem giỏ hàng",
+      "empty": "Giỏ hàng của bạn đang trống.",
+      "loadError": "Không tải được giỏ hàng."
+    }
+  },
   "checkout": { "title": "Thanh toán" },
   "account": { "title": "Tài khoản" },
+  "trackOrder": { "title": "Theo dõi đơn hàng" },
+  "compare": { "title": "So sánh sản phẩm" },
+  "wishlist": { "title": "Yêu thích" },
+  "support": { "title": "Hỗ trợ khách hàng" },
+  "help": { "title": "Trợ giúp" },
+  "about": { "title": "Về chúng tôi" },
   "notFound": {
     "title": "Không tìm thấy trang",
     "homeLink": "Về trang chủ"
   },
-  "header": { "navLabel": "Điều hướng chính" },
-  "footer": { "text": "ecm2 – Sàn thương mại điện tử" },
-  "languageSwitcher": {
+  "announcement": {
+    "label": "Khuyến mãi",
+    "black": "Black",
+    "friday": "Friday",
+    "upTo": "Lên đến",
+    "off": "GIẢM GIÁ",
+    "close": "Đóng thông báo khuyến mãi"
+  },
+  "header": {
+    "navLabel": "Điều hướng chính",
+    "welcome": "Chào mừng bạn đến với cửa hàng trực tuyến Clicon.",
+    "followUs": "Theo dõi chúng tôi:",
+    "searchLabel": "Tìm kiếm sản phẩm",
+    "searchPlaceholder": "Tìm kiếm mọi thứ...",
+    "searchSubmit": "Tìm",
+    "cart": "Giỏ hàng",
+    "cartWithTotal": "Giỏ hàng, số sản phẩm: {{total}}",
+    "signIn": "Đăng nhập",
+    "allCategories": "Tất cả danh mục"
+  },
+  "languageMenu": {
     "label": "Ngôn ngữ",
     "vi": "Tiếng Việt",
     "en": "English"
+  },
+  "currencyMenu": {
+    "label": "Tiền tệ",
+    "VND": "Đồng (VND)",
+    "USD": "Dollar (USD)"
+  },
+  "catalog": {
+    "categories": {
+      "computer-laptop": "Máy tính & Laptop",
+      "computer-accessories": "Phụ kiện máy tính",
+      "smartphone": "Điện thoại thông minh",
+      "headphone": "Tai nghe",
+      "mobile-accessories": "Phụ kiện điện thoại",
+      "gaming-console": "Máy chơi game",
+      "camera-photo": "Máy ảnh & Quay phim",
+      "tv-homes-appliances": "TV & Đồ gia dụng",
+      "watches-accessories": "Đồng hồ & Phụ kiện",
+      "gps-navigation": "GPS & Định vị",
+      "wearable-technology": "Thiết bị đeo thông minh"
+    },
+    "allBrands": "Tất cả",
+    "featuredTitle": { "smartphone": "Điện thoại nổi bật" },
+    "discount": "Giảm {{percent}}",
+    "discountText": { "smartphone": "Thoát khỏi ồn ào, đắm mình trong âm thanh kỳ diệu cùng tai nghe Xiaomi." },
+    "fallback": {
+      "category": "Danh mục khác",
+      "featuredTitle": "Sản phẩm nổi bật",
+      "discountText": "Khám phá các sản phẩm đang giảm giá."
+    },
+    "startingPrice": "Giá từ:",
+    "empty": "Chưa có danh mục nào.",
+    "loadError": "Không tải được danh mục."
+  },
+  "price": { "withCurrency": "{{price}} {{currency}}" },
+  "auth": {
+    "signInTitle": "Đăng nhập vào tài khoản",
+    "email": "Địa chỉ email",
+    "password": "Mật khẩu",
+    "showPassword": "Hiện mật khẩu",
+    "hidePassword": "Ẩn mật khẩu",
+    "forgotPassword": "Quên mật khẩu",
+    "login": "Đăng nhập",
+    "noAccount": "Chưa có tài khoản",
+    "createAccount": "Tạo tài khoản",
+    "unavailable": {
+      "login": "Chức năng đăng nhập chưa khả dụng.",
+      "forgotPassword": "Chức năng lấy lại mật khẩu chưa khả dụng.",
+      "createAccount": "Chức năng tạo tài khoản chưa khả dụng."
+    }
+  },
+  "footer": {
+    "customerSupport": "Hỗ trợ khách hàng:",
+    "topCategoriesTitle": "Danh mục hàng đầu",
+    "topCategories": {
+      "computerLaptop": "Máy tính & Laptop",
+      "smartphone": "Điện thoại",
+      "headphone": "Tai nghe",
+      "accessories": "Phụ kiện",
+      "cameraPhoto": "Máy ảnh & Quay phim",
+      "tvHomes": "TV & Gia dụng"
+    },
+    "browseAll": "Xem tất cả sản phẩm",
+    "quickLinksTitle": "Liên kết nhanh",
+    "quickLinks": {
+      "products": "Mua sắm",
+      "cart": "Giỏ hàng",
+      "wishlist": "Yêu thích",
+      "compare": "So sánh",
+      "trackOrder": "Theo dõi đơn hàng",
+      "help": "Trợ giúp",
+      "about": "Về chúng tôi"
+    },
+    "downloadAppTitle": "Tải ứng dụng",
+    "getItNow": "Tải ngay",
+    "popularTagsTitle": "Thẻ phổ biến",
+    "copyright": "Clicon - Mẫu giao diện thương mại điện tử © 2021. Thiết kế bởi Templatecookie"
+  },
+  "loadState": {
+    "loading": "Đang tải…",
+    "retry": "Thử lại"
   },
   "pageLoading": { "message": "Đang tải…" },
   "pageError": {

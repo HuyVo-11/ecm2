@@ -1,0 +1,40 @@
+@use '@/styles' as *;
+
+.company {
+  display: flex;
+  flex-direction: column;
+  grid-column: 1 / -1;
+  gap: $space-12;
+  align-items: flex-start;
+  min-width: 0;
+
+  @include tablet {
+    grid-column: auto;
+  }
+}
+
+.supportLabel {
+  @include text(body-sm);
+
+  color: $gray-500;
+}
+
+.phone {
+  @include text(body-lg, 500);
+
+  color: $white;
+}
+
+.address {
+  max-width: 248px;
+
+  @include text(body-md);
+
+  color: $gray-300;
+}
+
+.email {
+  @include text(body-md, 500);
+
+  color: $white;
+}

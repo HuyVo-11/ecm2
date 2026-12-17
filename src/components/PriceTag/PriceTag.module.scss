@@ -1,0 +1,35 @@
+@use '@/styles' as *;
+
+.priceTag {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: $space-4;
+
+  &.isAccent {
+    @include text(body-sm, 600);
+
+    color: $secondary-500;
+  }
+
+  &.isTotal {
+    @include text(body-sm, 500);
+
+    color: $gray-900;
+  }
+
+  &.isBoxed {
+    padding: $space-6 $space-12;
+
+    @include text(body-md, 600);
+
+    color: $gray-900;
+    background: $white;
+    border-radius: $radius-sm;
+  }
+}
+
+.oldPrice {
+  @include text(body-sm);
+
+  color: $gray-400;
+}

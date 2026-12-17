@@ -1,0 +1,60 @@
+@use '@/styles' as *;
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: $space-24;
+  padding: $space-32;
+}
+
+.title {
+  @include text(body-xl, 600);
+
+  text-align: center;
+}
+
+.forgotPassword {
+  @include text(body-sm, 500);
+
+  color: $secondary-500;
+
+  &:hover {
+    color: $secondary-700;
+  }
+}
+
+.eye {
+  color: $gray-900;
+
+  &:hover {
+    color: $gray-600;
+  }
+}
+
+.notice {
+  padding: $space-12 $space-16;
+
+  @include text(body-sm);
+
+  color: $gray-900;
+  background: $secondary-50;
+  border-radius: $radius-xs;
+}
+
+.divider {
+  display: flex;
+  gap: $space-8;
+  align-items: center;
+
+  @include text(body-sm);
+
+  color: $gray-500;
+  text-align: center;
+
+  &::before,
+  &::after {
+    content: '';
+    flex-grow: 1;
+    border-top: 1px solid $gray-100;
+  }
+}

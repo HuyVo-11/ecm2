@@ -1,0 +1,28 @@
+@use '@/styles' as *;
+
+@mixin marked {
+  @include text(body-sm, 500);
+
+  color: $gray-900;
+  background: $gray-50;
+}
+
+.menuLink {
+  @include menu-row;
+
+  &:hover,
+  &:focus-visible,
+  &[aria-current='page'] {
+    @include marked;
+  }
+
+  &:focus-visible {
+    outline-offset: -2px;
+  }
+
+  &.isHighlighted {
+    @include desktop {
+      @include marked;
+    }
+  }
+}

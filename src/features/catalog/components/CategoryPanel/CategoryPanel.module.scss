@@ -1,0 +1,39 @@
+@use '@/styles' as *;
+
+// 868px wide with the three columns of the design; narrower without the discount card
+.panel {
+  @include popup-surface($radius-sm);
+
+  position: absolute;
+  top: 0;
+  left: calc(100% + #{$space-12});
+  display: none;
+  grid-template-columns: 164px 312px;
+  grid-auto-columns: 312px;
+  grid-auto-flow: column;
+  gap: $space-20;
+  align-items: start;
+  padding: $space-20;
+
+  @include desktop {
+    display: grid;
+  }
+}
+
+.products {
+  display: flex;
+  flex-direction: column;
+  gap: $space-16;
+}
+
+.title {
+  @include text(body-md, 600);
+
+  text-transform: uppercase;
+}
+
+.productList {
+  display: flex;
+  flex-direction: column;
+  gap: $space-16;
+}

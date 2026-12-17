@@ -28,7 +28,7 @@ reviewer đọc để đánh giá. Viết mỗi rule thành một câu ngắn, k
 | Styling | SCSS Modules (`sass`); tokens as SCSS variables in `src/styles/`, no runtime theming / dark mode — see `coding-style.md` §6 | in use |
 | Style lint | Stylelint (`stylelint-config-standard-scss` + property-order plugin), script `npm run lint:css` | in use |
 | Font | Public Sans | in use |
-| Icons | `lucide-react` or custom Figma SVGs — TODO: ADR when first needed | — |
+| Icons | Phosphor Icons (`@phosphor-icons/react`) — see [ADR 0001](../adr/0001-phosphor-icons.md) | in use |
 | i18n | `react-i18next`; languages: Vietnamese (default) + English | in use |
 | Formatter | None (no Prettier); format by hand per `coding-style.md` §2 | decided |
 | Testing | Not chosen yet. The main agent decides it (ADR, with the user's OK); the coder installs it on a main-agent order. The tester never installs anything. | — |

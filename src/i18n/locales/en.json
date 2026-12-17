@@ -1,22 +1,139 @@
 {
+  "common": { "shopNow": "Shop now" },
   "home": { "title": "Home" },
   "products": { "title": "Products" },
   "category": { "title": "Category" },
   "productDetail": { "title": "Product details" },
   "search": { "title": "Search" },
-  "cart": { "title": "Cart" },
+  "cart": {
+    "title": "Cart",
+    "summary": {
+      "title": "Shopping Cart",
+      "quantity": "{{quantity}} x",
+      "remove": "Remove {{name}} from the cart",
+      "subtotal": "Sub-Total:",
+      "checkout": "Checkout now",
+      "viewCart": "View cart",
+      "empty": "Your cart is empty.",
+      "loadError": "Your cart cannot be loaded."
+    }
+  },
   "checkout": { "title": "Checkout" },
   "account": { "title": "Account" },
+  "trackOrder": { "title": "Track order" },
+  "compare": { "title": "Compare" },
+  "wishlist": { "title": "Wishlist" },
+  "support": { "title": "Customer support" },
+  "help": { "title": "Need help" },
+  "about": { "title": "About us" },
   "notFound": {
     "title": "Page not found",
     "homeLink": "Back to home"
   },
-  "header": { "navLabel": "Main navigation" },
-  "footer": { "text": "ecm2 – E-commerce marketplace" },
-  "languageSwitcher": {
+  "announcement": {
+    "label": "Promotion",
+    "black": "Black",
+    "friday": "Friday",
+    "upTo": "Up to",
+    "off": "OFF",
+    "close": "Close the promotion"
+  },
+  "header": {
+    "navLabel": "Main navigation",
+    "welcome": "Welcome to Clicon online eCommerce store.",
+    "followUs": "Follow us:",
+    "searchLabel": "Search for products",
+    "searchPlaceholder": "Search for anything...",
+    "searchSubmit": "Search",
+    "cart": "Shopping cart",
+    "cartWithTotal": "Shopping cart, number of products: {{total}}",
+    "signIn": "Sign in",
+    "allCategories": "All Category"
+  },
+  "languageMenu": {
     "label": "Language",
     "vi": "Tiếng Việt",
     "en": "English"
+  },
+  "currencyMenu": {
+    "label": "Currency",
+    "VND": "Đồng (VND)",
+    "USD": "Dollar (USD)"
+  },
+  "catalog": {
+    "categories": {
+      "computer-laptop": "Computer & Laptop",
+      "computer-accessories": "Computer Accessories",
+      "smartphone": "SmartPhone",
+      "headphone": "Headphone",
+      "mobile-accessories": "Mobile Accessories",
+      "gaming-console": "Gaming Console",
+      "camera-photo": "Camera & Photo",
+      "tv-homes-appliances": "TV & Homes Appliances",
+      "watches-accessories": "Watches & Accessories",
+      "gps-navigation": "GPS & Navigation",
+      "wearable-technology": "Wearable Technology"
+    },
+    "allBrands": "All",
+    "featuredTitle": { "smartphone": "Featured phones" },
+    "discount": "{{percent}} Discount",
+    "discountText": { "smartphone": "Escape the noise, It's time to hear the magic with Xiaomi Earbuds." },
+    "fallback": {
+      "category": "Other category",
+      "featuredTitle": "Featured products",
+      "discountText": "Discover the discounted products."
+    },
+    "startingPrice": "Starting price:",
+    "empty": "There are no categories yet.",
+    "loadError": "The categories cannot be loaded."
+  },
+  "price": { "withCurrency": "{{price}} {{currency}}" },
+  "auth": {
+    "signInTitle": "Sign in to your account",
+    "email": "Email Address",
+    "password": "Password",
+    "showPassword": "Show the password",
+    "hidePassword": "Hide the password",
+    "forgotPassword": "Forgot password",
+    "login": "Login",
+    "noAccount": "Don't have account",
+    "createAccount": "Create account",
+    "unavailable": {
+      "login": "Login is not available yet.",
+      "forgotPassword": "Password recovery is not available yet.",
+      "createAccount": "Creating an account is not available yet."
+    }
+  },
+  "footer": {
+    "customerSupport": "Customer Supports:",
+    "topCategoriesTitle": "Top category",
+    "topCategories": {
+      "computerLaptop": "Computer & Laptop",
+      "smartphone": "SmartPhone",
+      "headphone": "Headphone",
+      "accessories": "Accessories",
+      "cameraPhoto": "Camera & Photo",
+      "tvHomes": "TV & Homes"
+    },
+    "browseAll": "Browse all products",
+    "quickLinksTitle": "Quick links",
+    "quickLinks": {
+      "products": "Shop product",
+      "cart": "Shopping cart",
+      "wishlist": "Wishlist",
+      "compare": "Compare",
+      "trackOrder": "Track order",
+      "help": "Customer help",
+      "about": "About us"
+    },
+    "downloadAppTitle": "Download app",
+    "getItNow": "Get it now",
+    "popularTagsTitle": "Popular tag",
+    "copyright": "Clicon - eCommerce Template © 2021. Design by Templatecookie"
+  },
+  "loadState": {
+    "loading": "Loading…",
+    "retry": "Retry"
   },
   "pageLoading": { "message": "Loading…" },
   "pageError": {

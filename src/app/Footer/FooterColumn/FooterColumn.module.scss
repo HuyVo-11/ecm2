@@ -1,0 +1,23 @@
+@use '@/styles' as *;
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: $space-12;
+  min-width: 0;
+
+  // Takes the whole row on mobile, where two narrow columns sit side by side
+  &.isWide {
+    grid-column: 1 / -1;
+
+    @include tablet {
+      grid-column: auto;
+    }
+  }
+}
+
+.title {
+  @include text(label-02);
+
+  color: $white;
+}
