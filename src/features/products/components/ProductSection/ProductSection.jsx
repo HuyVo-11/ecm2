@@ -5,9 +5,10 @@ import AsyncContent from '@/components/AsyncContent/AsyncContent'
 import SectionHeader from '@/components/SectionHeader/SectionHeader'
 import { getPanelId, getTabId } from '@/components/Tabs/tabIds'
 import Tabs from '@/components/Tabs/Tabs'
+import { ALL_PRODUCT_TYPES } from '@/constants'
 import { useAsyncData } from '@/hooks/useAsyncData'
 
-import { ALL_TYPES, filterByType } from '../../productTypes'
+import { filterByType } from '../../productTypes'
 import StoreProductCard from '../StoreProductCard'
 
 import styles from './ProductSection.module.scss'
@@ -25,9 +26,9 @@ const ProductSection = ({
     const { t } = useTranslation()
     const tabsId = useId()
     const { status, data, reload } = useAsyncData(load)
-    const [currentType, setCurrentType] = useState(ALL_TYPES)
+    const [currentType, setCurrentType] = useState(ALL_PRODUCT_TYPES)
     const products = data ? filterByType(data.products, currentType) : []
-    const tabs = [ALL_TYPES, ...types].map((type) => ({
+    const tabs = [ALL_PRODUCT_TYPES, ...types].map((type) => ({
         key: type,
         label: t(`products.types.${type}`),
     }))

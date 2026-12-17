@@ -4,16 +4,13 @@ import { useTranslation } from 'react-i18next'
 
 import LoadState from '@/components/LoadState/LoadState'
 import MenuLink from '@/components/MenuLink/MenuLink'
+import { CATEGORY_PANEL_SWITCH_DELAY_MS } from '@/constants'
 import { getCategoryPath } from '@/utils/paths'
 
 import { usePointedSlug } from '../../hooks/usePointedSlug'
 import CategoryPanel from '../CategoryPanel/CategoryPanel'
 
 import styles from './CategoryMenu.module.scss'
-
-// How long the mouse must rest on a category before it closes the open panel, in ms. Crossing a
-// category on the way to the panel takes less.
-const PANEL_SWITCH_DELAY = 250
 
 // Category links of the categories popup. The category pointed at, at first the one with featured
 // data, opens its side panel; both are desktop only, in CSS. Takes the result of `useCategories`.
@@ -58,7 +55,10 @@ const CategoryMenu = ({ status, categories, onRetry }) => {
                                     to={getCategoryPath(slug)}
                                     isHighlighted={isActive}
                                     onMouseEnter={() =>
-                                        pointAt(slug, isPanelOpen ? PANEL_SWITCH_DELAY : 0)
+                                        pointAt(
+                                            slug,
+                                            isPanelOpen ? CATEGORY_PANEL_SWITCH_DELAY_MS : 0,
+                                        )
                                     }
                                     onMouseLeave={cancelPoint}
                                     onFocus={() => pointAt(slug)}

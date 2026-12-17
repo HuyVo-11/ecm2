@@ -1,13 +1,11 @@
-const MINUTE = 60
-const HOUR = 60 * MINUTE
-const DAY = 24 * HOUR
+import { DAY_IN_SECONDS, HOUR_IN_SECONDS, MINUTE_IN_SECONDS } from '@/constants'
 
 // 90061 → { days: 1, hours: 1, minutes: 1, seconds: 1 }
 export const getTimeParts = (totalSeconds) => {
     return {
-        days: Math.floor(totalSeconds / DAY),
-        hours: Math.floor((totalSeconds % DAY) / HOUR),
-        minutes: Math.floor((totalSeconds % HOUR) / MINUTE),
-        seconds: totalSeconds % MINUTE,
+        days: Math.floor(totalSeconds / DAY_IN_SECONDS),
+        hours: Math.floor((totalSeconds % DAY_IN_SECONDS) / HOUR_IN_SECONDS),
+        minutes: Math.floor((totalSeconds % HOUR_IN_SECONDS) / MINUTE_IN_SECONDS),
+        seconds: totalSeconds % MINUTE_IN_SECONDS,
     }
 }

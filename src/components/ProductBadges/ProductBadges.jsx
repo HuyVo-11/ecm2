@@ -1,17 +1,10 @@
 import { useTranslation } from 'react-i18next'
 
 import Badge from '@/components/Badge/Badge'
+import { BADGE_TONES } from '@/constants'
 import { formatPercent } from '@/utils/formatNumber'
 
 import styles from './ProductBadges.module.scss'
-
-const BADGE_TONES = {
-    discount: 'warning',
-    hot: 'danger',
-    soldOut: 'neutral',
-    bestDeals: 'info',
-    sale: 'success',
-}
 
 // Badges in the top corner of a product card, its nearest positioned ancestor. `badges` is a list
 // of { type, rate }, with `rate` for the discount only.

@@ -1,5 +1,4 @@
-// The design shows prices the US way ("$1,500") in both languages.
-const PRICE_LOCALE = 'en-US'
+import { PRICE_LOCALE } from '@/constants'
 
 // Cents show only when the amount has some, or always with `hasCents`.
 export const formatPrice = (amount, currency, { hasCents = !Number.isInteger(amount) } = {}) => {

@@ -1,7 +1,9 @@
 import i18n from 'i18next'
 import { initReactI18next } from 'react-i18next'
 
-import { DEFAULT_LANGUAGE, LANGUAGES, readSavedLanguage, saveLanguage } from './language'
+import { DEFAULT_LANGUAGE, LANGUAGES } from '@/constants'
+
+import { readSavedLanguage, saveLanguage } from './language'
 import en from './locales/en.json'
 import vi from './locales/vi.json'
 

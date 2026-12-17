@@ -1,9 +1,9 @@
 import { useTranslation } from 'react-i18next'
 
+import { FEATURED_PRODUCT_TYPES } from '@/constants'
+
 import { fetchFeaturedProducts } from '../api'
 import ProductSection from './ProductSection/ProductSection'
-
-const TYPES = ['smartphone', 'laptop', 'headphone', 'tv']
 
 // `aside` are the banners beside the products
 const FeaturedProducts = ({ aside }) => {
@@ -13,7 +13,7 @@ const FeaturedProducts = ({ aside }) => {
         <ProductSection
             title={t('products.featuredTitle')}
             load={fetchFeaturedProducts}
-            types={TYPES}
+            types={FEATURED_PRODUCT_TYPES}
             browsePath="/products"
             aside={aside}
             isAsideFirst

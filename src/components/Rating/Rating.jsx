@@ -1,12 +1,10 @@
 import { StarIcon } from '@phosphor-icons/react/Star'
 import { useTranslation } from 'react-i18next'
 
+import { STAR_SIZES, STARS } from '@/constants'
 import { formatNumber } from '@/utils/formatNumber'
 
 import styles from './Rating.module.scss'
-
-const STARS = [1, 2, 3, 4, 5]
-const STAR_SIZES = { small: 16, large: 20 }
 
 // Stars out of five and the number of reviews
 const Rating = ({ value, reviewCount, size = 'small' }) => {

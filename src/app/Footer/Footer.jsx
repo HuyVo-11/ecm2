@@ -2,12 +2,13 @@ import { ArrowRightIcon } from '@phosphor-icons/react/ArrowRight'
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router'
 
+import { POPULAR_TAGS, QUICK_LINKS, TOP_CATEGORY_LINKS } from '@/constants'
+
 import { APP_STORES } from './appStores'
 import AppStoreLink from './AppStoreLink/AppStoreLink'
 import FooterColumn from './FooterColumn/FooterColumn'
 import FooterCompany from './FooterCompany/FooterCompany'
 import FooterLinkList from './FooterLinkList/FooterLinkList'
-import { POPULAR_TAGS, QUICK_LINKS, TOP_CATEGORIES } from './footerLinks'
 import TagList from './TagList/TagList'
 
 import styles from './Footer.module.scss'
@@ -23,7 +24,7 @@ const Footer = () => {
                 <FooterCompany />
                 <FooterColumn title={t('footer.topCategoriesTitle')}>
                     <div>
-                        <FooterLinkList links={withLabels(TOP_CATEGORIES, 'topCategories')} />
+                        <FooterLinkList links={withLabels(TOP_CATEGORY_LINKS, 'topCategories')} />
                         <Link to="/products" className={styles.browseAll}>
                             {t('footer.browseAll')}
                             <ArrowRightIcon

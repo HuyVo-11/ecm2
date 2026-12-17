@@ -5,9 +5,9 @@ import { NavLink } from 'react-router'
 
 import MenuLink from '@/components/MenuLink/MenuLink'
 import Popup from '@/components/Popup/Popup'
+import { HEADER_PHONE } from '@/constants'
 import { CategoryMenu, useCategories } from '@/features/catalog'
 
-import { HEADER_PHONE } from '../../contactInfo'
 import { HEADER_LINKS } from '../headerLinks'
 
 import styles from './BottomBar.module.scss'

@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 
-// How long after the last scroll event a movement counts as finished, in ms
-const SCROLL_END_DELAY = 100
+import { SCROLL_END_DELAY_MS } from '@/constants'
 
 // Distance between the starts of two neighboring items of the row
 const getStep = (track) => {
@@ -43,7 +42,7 @@ export const useCarousel = () => {
 
     const handleScroll = () => {
         clearTimeout(timerRef.current)
-        timerRef.current = setTimeout(measure, SCROLL_END_DELAY)
+        timerRef.current = setTimeout(measure, SCROLL_END_DELAY_MS)
     }
 
     const goTo = (index) => {

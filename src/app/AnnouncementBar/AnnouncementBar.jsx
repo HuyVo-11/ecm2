@@ -4,11 +4,10 @@ import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 import Button from '@/components/Button/Button'
+import { ANNOUNCEMENT_DISCOUNT_RATE } from '@/constants'
 import { formatPercent } from '@/utils/formatNumber'
 
 import styles from './AnnouncementBar.module.scss'
-
-const DISCOUNT_RATE = 0.59
 
 // Once closed it stays hidden until the page is reloaded: the layout is never unmounted.
 const AnnouncementBar = () => {
@@ -27,7 +26,7 @@ const AnnouncementBar = () => {
                 <p className={styles.offer}>
                     <span className={styles.upTo}>{t('announcement.upTo')}</span>{' '}
                     <span className={styles.percent}>
-                        {formatPercent(DISCOUNT_RATE, i18n.language)}
+                        {formatPercent(ANNOUNCEMENT_DISCOUNT_RATE, i18n.language)}
                     </span>{' '}
                     <span className={styles.off}>{t('announcement.off')}</span>
                 </p>

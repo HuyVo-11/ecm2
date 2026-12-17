@@ -1,8 +1,8 @@
 import { useTranslation } from 'react-i18next'
 
-import { CURRENCIES, useCurrency } from '@/features/currency'
+import { CURRENCIES, LANGUAGES } from '@/constants'
+import { useCurrency } from '@/features/currency'
 import { changeLanguage } from '@/i18n'
-import { LANGUAGES } from '@/i18n/language'
 
 import ChoicePopup from '../ChoicePopup/ChoicePopup'
 import FlagUs from '../FlagUs/FlagUs'

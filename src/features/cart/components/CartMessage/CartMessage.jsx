@@ -2,10 +2,9 @@ import { CheckCircleIcon } from '@phosphor-icons/react/CheckCircle'
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
-import styles from './CartMessage.module.scss'
+import { CART_MESSAGE_DURATION_MS } from '@/constants'
 
-// How long the message stays, in ms
-const MESSAGE_DURATION = 4000
+import styles from './CartMessage.module.scss'
 
 // Confirms each addition to the cart for a moment. The status region is always in the page:
 // screen readers announce only what changes inside it.
@@ -17,7 +16,7 @@ const CartMessage = ({ addition }) => {
     useEffect(() => {
         if (key === null) return undefined
 
-        const timerId = setTimeout(() => setHiddenKey(key), MESSAGE_DURATION)
+        const timerId = setTimeout(() => setHiddenKey(key), CART_MESSAGE_DURATION_MS)
         return () => clearTimeout(timerId)
     }, [key])
 
