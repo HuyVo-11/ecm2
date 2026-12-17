@@ -1,0 +1,15 @@
+@use '@/styles' as *;
+
+.footer {
+  border-top: 1px solid $gray-100;
+}
+
+.text {
+  @include container;
+
+  padding-block: $space-24;
+
+  @include text(body-sm);
+
+  color: $gray-600;
+}

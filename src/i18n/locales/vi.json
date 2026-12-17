@@ -1,0 +1,27 @@
+{
+  "home": { "title": "Trang chủ" },
+  "products": { "title": "Sản phẩm" },
+  "category": { "title": "Danh mục" },
+  "productDetail": { "title": "Chi tiết sản phẩm" },
+  "search": { "title": "Tìm kiếm" },
+  "cart": { "title": "Giỏ hàng" },
+  "checkout": { "title": "Thanh toán" },
+  "account": { "title": "Tài khoản" },
+  "notFound": {
+    "title": "Không tìm thấy trang",
+    "homeLink": "Về trang chủ"
+  },
+  "header": { "navLabel": "Điều hướng chính" },
+  "footer": { "text": "ecm2 – Sàn thương mại điện tử" },
+  "languageSwitcher": {
+    "label": "Ngôn ngữ",
+    "vi": "Tiếng Việt",
+    "en": "English"
+  },
+  "pageLoading": { "message": "Đang tải…" },
+  "pageError": {
+    "title": "Đã xảy ra lỗi",
+    "message": "Không thể hiển thị trang này. Vui lòng thử lại.",
+    "retry": "Thử lại"
+  }
+}

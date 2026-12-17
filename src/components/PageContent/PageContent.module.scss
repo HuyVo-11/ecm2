@@ -1,0 +1,25 @@
+@use '@/styles' as *;
+
+.pageContent {
+  @include container;
+
+  display: flex;
+  flex-direction: column;
+  gap: $space-16;
+  align-items: flex-start;
+  padding-block: $space-32;
+
+  @include tablet {
+    padding-block: $space-48;
+  }
+}
+
+.title {
+  max-width: 100%;
+
+  @include text(heading-03);
+
+  @include tablet {
+    @include text(heading-01);
+  }
+}

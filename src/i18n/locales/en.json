@@ -1,0 +1,27 @@
+{
+  "home": { "title": "Home" },
+  "products": { "title": "Products" },
+  "category": { "title": "Category" },
+  "productDetail": { "title": "Product details" },
+  "search": { "title": "Search" },
+  "cart": { "title": "Cart" },
+  "checkout": { "title": "Checkout" },
+  "account": { "title": "Account" },
+  "notFound": {
+    "title": "Page not found",
+    "homeLink": "Back to home"
+  },
+  "header": { "navLabel": "Main navigation" },
+  "footer": { "text": "ecm2 – E-commerce marketplace" },
+  "languageSwitcher": {
+    "label": "Language",
+    "vi": "Tiếng Việt",
+    "en": "English"
+  },
+  "pageLoading": { "message": "Loading…" },
+  "pageError": {
+    "title": "Something went wrong",
+    "message": "This page cannot be displayed. Please try again.",
+    "retry": "Retry"
+  }
+}

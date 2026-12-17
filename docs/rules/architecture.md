@@ -22,14 +22,14 @@ reviewer đọc để đánh giá. Viết mỗi rule thành một câu ngắn, k
 | UI | React 19 | in use |
 | Build / dev server | Vite 8 + `@vitejs/plugin-react` | in use |
 | Lint | Oxlint (`react`, `oxc` plugins) — see `.oxlintrc.json` | in use |
-| Routing | React Router | decided, not installed |
+| Routing | React Router | in use |
 | State management | React state + Context (no Redux / Zustand) | decided |
 | Data fetching / API | One shared `fetch` wrapper in `services/`; mock data until a backend exists | decided |
-| Styling | SCSS Modules (`sass`); tokens as SCSS variables in `src/styles/`, no runtime theming / dark mode — see `coding-style.md` §6 | decided, not installed |
-| Style lint | Stylelint (`stylelint-config-standard-scss` + property-order plugin), script `npm run lint:css` | decided, not installed |
-| Font | Public Sans | decided, not installed |
+| Styling | SCSS Modules (`sass`); tokens as SCSS variables in `src/styles/`, no runtime theming / dark mode — see `coding-style.md` §6 | in use |
+| Style lint | Stylelint (`stylelint-config-standard-scss` + property-order plugin), script `npm run lint:css` | in use |
+| Font | Public Sans | in use |
 | Icons | `lucide-react` or custom Figma SVGs — TODO: ADR when first needed | — |
-| i18n | `react-i18next`; languages: Vietnamese (default) + English | decided, not installed |
+| i18n | `react-i18next`; languages: Vietnamese (default) + English | in use |
 | Formatter | None (no Prettier); format by hand per `coding-style.md` §2 | decided |
 | Testing | Not chosen yet. The main agent decides it (ADR, with the user's OK); the coder installs it on a main-agent order. The tester never installs anything. | — |
 
@@ -69,7 +69,7 @@ Admin (later) gets its own pages under `pages/admin/` and features under `featur
 3. `components/` (shared) must not import from `features/`, `pages/` or `services/`; they get data through props.
 4. A feature must not import another feature's internals — only what it exports from its `index.js`.
 5. Business logic (price totals, cart rules, filters) lives in hooks or plain functions, not inside JSX.
-6. Global client state (cart, current user, language) lives in a Context provider under `app/` or the owning feature; each Context exposes a `useXxx()` hook and is not read with `useContext` directly elsewhere.
+6. Global client state (cart, current user) lives in a Context provider under `app/` or the owning feature; each Context exposes a `useXxx()` hook and is not read with `useContext` directly elsewhere. The current language is held by i18next (`src/i18n/`) and read with `useTranslation()`, with no Context of its own.
 
 ## Data layer (mock → real API)
 

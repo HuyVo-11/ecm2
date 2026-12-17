@@ -1,0 +1,45 @@
+@use '@/styles' as *;
+
+.header {
+  border-bottom: 1px solid $gray-100;
+}
+
+.inner {
+  @include container;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-12 $space-24;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: $space-16;
+}
+
+.siteName {
+  @include text(heading-03);
+
+  &:hover {
+    color: $primary-600;
+  }
+}
+
+.navList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-8 $space-16;
+
+  @include tablet {
+    column-gap: $space-24;
+  }
+}
+
+.navLink {
+  @include text(body-sm, 500);
+
+  color: $gray-700;
+
+  &:hover {
+    color: $gray-900;
+    text-decoration: underline;
+  }
+}

@@ -1,0 +1,48 @@
+@use 'sass:list';
+@use 'sass:map';
+@use 'sass:math';
+@use 'breakpoints' as *;
+@use 'spacing' as *;
+@use 'typography' as *;
+
+// Text style from Figma: `@include text(heading-01)`, `@include text(body-md, 600)`.
+@mixin text($style, $weight: null) {
+  $config: map.get($text-styles, $style);
+
+  @if not $config {
+    @error 'Unknown text style "#{$style}". Available: #{map.keys($text-styles)}.';
+  }
+
+  $weights: map.get($config, weights);
+  $font-weight: $weight or list.nth($weights, 1);
+
+  @if not list.index($weights, $font-weight) {
+    @error 'Text style "#{$style}" has no weight #{$font-weight}. Available: #{$weights}.';
+  }
+
+  font-size: math.div(map.get($config, size), 16) * 1rem;
+  font-weight: $font-weight;
+  line-height: math.div(map.get($config, line), 16) * 1rem;
+  letter-spacing: map.get($config, spacing) or 0;
+  text-transform: map.get($config, case) or none;
+}
+
+// Centered page width. The side margins of the design are auto margins, never padding.
+@mixin container {
+  width: 100%;
+  max-width: calc(#{$container-width} + 2 * #{$container-padding});
+  margin-inline: auto;
+  padding-inline: $container-padding;
+}
+
+@mixin tablet {
+  @media (width >= $breakpoint-tablet) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @media (width >= $breakpoint-desktop) {
+    @content;
+  }
+}

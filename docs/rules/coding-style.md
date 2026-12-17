@@ -53,7 +53,7 @@ No formatter is used; match the existing code by hand:
 ## 5. Imports
 
 5.1. Order: external packages → internal modules (`@/…`) → relative imports → assets → styles, separated by a blank line.
-5.2. Use the `@/` alias (→ `src/`) for anything outside the current feature/folder; relative paths only within the same folder or feature.
+5.2. Use the `@/` alias (→ `src/`) for anything outside the current feature/folder; relative paths only within the same folder or feature. `src/app/` counts as one unit: its files import each other with relative paths.
 5.3. Import a feature only through its `index.js` (`@/features/cart`), never its internal files.
 
 ## 6. Styling (SCSS Modules)
@@ -91,15 +91,16 @@ No formatter is used; match the existing code by hand:
 - `display-01` … `display-05`
 - `heading-01` … `heading-05` (`heading-04`, `heading-05` uppercase)
 - `label-01` … `label-05` (uppercase)
-- `body-xxl`, `body-xl`, `body-lg`, `body-md`, `body-sm`, `body-tiny`, `body-xs`, each with weight `400`, `500` or `600`.
+- `body-xxl`, `body-xl`, `body-lg`, `body-md`, `body-sm`, `body-tiny`, `body-xs`, each with weight `400`, `500` or `600` — except `body-xxl`, which has only `400`.
 6.3.3. Text is styled only with the mixin `@include text(<style>)` or `@include text(<body-style>, <weight>)`. Do not set `font-size`, `font-weight`, `line-height`, `letter-spacing` or `font-family` directly in component styles.
-6.3.4. Font size, line height and letter spacing of each style are defined once in `_typography.scss`, taken from Figma. TODO: exact values — filled in by the first styles order.
+6.3.4. Font size, line height and letter spacing of each style are defined once in `_typography.scss`, taken from Figma. Values: the Typography table in `docs/specs/0001-project-foundation.md`.
 
 ### 6.4 Units and values
 
 6.4.1. Font sizes and spacing use `rem` through tokens (`$space-*`, on a 4px scale); borders use `px`. No magic numbers for spacing, radii, shadows or z-index — use `$space-*`, `$radius-*`, `$shadow-*`, `$z-*` tokens.
 6.4.2. No `!important`.
 6.4.3. Media queries only through the breakpoint mixins (§7); no raw `@media (min-width: …)`.
+6.4.4. No `padding` value above 50px on any side, at any screen size, so layouts do not break on narrow screens. Larger offsets in the design are built with `max-width` + auto margins, `gap` or Grid / Flexbox.
 
 ### 6.5 Selectors
 
@@ -116,7 +117,7 @@ No formatter is used; match the existing code by hand:
 3. Typography — `@include text(…)`, `color`, `text-*`, `white-space`
 4. Visual — `background`, `border-radius`, `box-shadow`, `opacity`
 5. Other — `transition`, `animation`, `transform`, `cursor`, `pointer-events`
-6.6.2. `@include` of non-typography mixins comes first in the rule; nested selectors come last.
+6.6.2. `@include` of non-typography mixins without a block (e.g. `container`) comes first in the rule. Breakpoint mixins with a block (`@include tablet { … }`) come after the base declarations, so they can override them; nested selectors come last.
 
 ### 6.7 States, motion and layout
 
@@ -142,7 +143,7 @@ No formatter is used; match the existing code by hand:
 
 ## 8. Internationalization (i18n)
 
-8.1. No hard-coded user-visible text in components; use `t('key')` from `react-i18next`.
+8.1. No hard-coded user-visible text in components; use `t('key')` from `react-i18next`. Exception: the site name, which is the same in every language.
 8.2. Keys are namespaced by feature/page in dot form: `cart.emptyTitle`, `home.bestDeals.title`.
 8.3. Every key exists in both `vi.json` and `en.json`. Vietnamese is the default and fallback language.
 8.4. Prices, numbers and dates are formatted with `Intl` according to the current language (helpers in `utils/`), never by string concatenation.
