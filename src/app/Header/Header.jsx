@@ -4,12 +4,14 @@ import TopBar from './TopBar/TopBar'
 
 import styles from './Header.module.scss'
 
-export default function Header() {
-  return (
-    <header className={styles.header}>
-      <TopBar />
-      <MiddleBar />
-      <BottomBar />
-    </header>
-  )
+const Header = () => {
+    return (
+        <header className={styles.header}>
+            <TopBar />
+            <MiddleBar />
+            <BottomBar />
+        </header>
+    )
 }
+
+export default Header

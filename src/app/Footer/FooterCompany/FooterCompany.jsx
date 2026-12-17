@@ -6,18 +6,20 @@ import { ADDRESS, EMAIL, SUPPORT_PHONE } from '../../contactInfo'
 
 import styles from './FooterCompany.module.scss'
 
-export default function FooterCompany() {
-  const { t } = useTranslation()
+const FooterCompany = () => {
+    const { t } = useTranslation()
 
-  return (
-    <div className={styles.company}>
-      <Logo hasAccent />
-      <div>
-        <p className={styles.supportLabel}>{t('footer.customerSupport')}</p>
-        <p className={styles.phone}>{SUPPORT_PHONE}</p>
-      </div>
-      <p className={styles.address}>{ADDRESS}</p>
-      <p className={styles.email}>{EMAIL}</p>
-    </div>
-  )
+    return (
+        <div className={styles.company}>
+            <Logo hasAccent />
+            <div>
+                <p className={styles.supportLabel}>{t('footer.customerSupport')}</p>
+                <p className={styles.phone}>{SUPPORT_PHONE}</p>
+            </div>
+            <p className={styles.address}>{ADDRESS}</p>
+            <p className={styles.email}>{EMAIL}</p>
+        </div>
+    )
 }
+
+export default FooterCompany

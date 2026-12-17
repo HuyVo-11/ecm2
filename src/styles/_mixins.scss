@@ -10,67 +10,75 @@
 
 // Text style from Figma: `@include text(heading-01)`, `@include text(body-md, 600)`.
 @mixin text($style, $weight: null) {
-  $config: map.get($text-styles, $style);
+    $config: map.get($text-styles, $style);
 
-  @if not $config {
-    @error 'Unknown text style "#{$style}". Available: #{map.keys($text-styles)}.';
-  }
+    @if not $config {
+        @error 'Unknown text style "#{$style}". Available: #{map.keys($text-styles)}.';
+    }
 
-  $weights: map.get($config, weights);
-  $font-weight: $weight or list.nth($weights, 1);
+    $weights: map.get($config, weights);
+    $font-weight: $weight or list.nth($weights, 1);
 
-  @if not list.index($weights, $font-weight) {
-    @error 'Text style "#{$style}" has no weight #{$font-weight}. Available: #{$weights}.';
-  }
+    @if not list.index($weights, $font-weight) {
+        @error 'Text style "#{$style}" has no weight #{$font-weight}. Available: #{$weights}.';
+    }
 
-  font-size: math.div(map.get($config, size), 16) * 1rem;
-  font-weight: $font-weight;
-  line-height: math.div(map.get($config, line), 16) * 1rem;
-  letter-spacing: map.get($config, spacing) or 0;
-  text-transform: map.get($config, case) or none;
+    font-size: math.div(map.get($config, size), 16) * 1rem;
+    font-weight: $font-weight;
+    line-height: math.div(map.get($config, line), 16) * 1rem;
+    letter-spacing: map.get($config, spacing) or 0;
+    text-transform: map.get($config, case) or none;
 }
 
 // Centered page width. The side margins of the design are auto margins, never padding.
 @mixin container {
-  width: 100%;
-  max-width: calc(#{$container-width} + 2 * #{$container-padding});
-  margin-inline: auto;
-  padding-inline: $container-padding;
+    width: 100%;
+    max-width: calc(#{$container-width} + 2 * #{$container-padding});
+    margin-inline: auto;
+    padding-inline: $container-padding;
+}
+
+// Cuts a text off with "…" after a number of lines.
+@mixin line-clamp($lines) {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-line-clamp: $lines;
+    -webkit-box-orient: vertical;
 }
 
 // White box of every popup. The border is an outline drawn inside the edge, as in Figma, so it
 // takes no room from the content and no row background covers it.
 @mixin popup-surface($radius) {
-  background: $white;
-  border-radius: $radius;
-  box-shadow: $shadow-dropdown;
-  outline: 1px solid $gray-100;
-  outline-offset: -1px;
+    background: $white;
+    border-radius: $radius;
+    box-shadow: $shadow-dropdown;
+    outline: 1px solid $gray-100;
+    outline-offset: -1px;
 }
 
 // One row of a popup list: a link or a button.
 @mixin menu-row {
-  display: flex;
-  gap: $space-8;
-  align-items: center;
-  width: 100%;
-  min-height: 36px;
-  padding: $space-8 $space-16;
+    display: flex;
+    gap: $space-8;
+    align-items: center;
+    width: 100%;
+    min-height: 36px;
+    padding: $space-8 $space-16;
 
-  @include text(body-sm);
+    @include text(body-sm);
 
-  color: $gray-600;
-  text-align: start;
+    color: $gray-600;
+    text-align: start;
 }
 
 @mixin tablet {
-  @media (width >= $breakpoint-tablet) {
-    @content;
-  }
+    @media (width >= $breakpoint-tablet) {
+        @content;
+    }
 }
 
 @mixin desktop {
-  @media (width >= $breakpoint-desktop) {
-    @content;
-  }
+    @media (width >= $breakpoint-desktop) {
+        @content;
+    }
 }

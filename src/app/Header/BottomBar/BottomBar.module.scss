@@ -1,122 +1,122 @@
 @use '@/styles' as *;
 
 .bottomBar {
-  background: $white;
-  box-shadow: inset 0 -1px $gray-100;
+    background: $white;
+    box-shadow: inset 0 -1px $gray-100;
 }
 
 .inner {
-  @include container;
+    @include container;
 
-  display: flex;
-  gap: $space-8;
-  align-items: center;
-  justify-content: space-between;
-  padding-block: $space-16;
+    display: flex;
+    gap: $space-8;
+    align-items: center;
+    justify-content: space-between;
+    padding-block: $space-16;
 }
 
 .nav {
-  display: flex;
-  gap: $space-24;
-  align-items: center;
+    display: flex;
+    gap: $space-24;
+    align-items: center;
 }
 
 .categoryButton {
-  display: flex;
-  gap: $space-8;
-  align-items: center;
-  min-height: 48px;
-  padding: $space-14 $space-12;
+    display: flex;
+    gap: $space-8;
+    align-items: center;
+    min-height: 48px;
+    padding: $space-14 $space-12;
 
-  @include text(body-sm, 500);
+    @include text(body-sm, 500);
 
-  color: $gray-900;
-  background: $gray-50;
-  border-radius: $radius-xs;
+    color: $gray-900;
+    background: $gray-50;
+    border-radius: $radius-xs;
 
-  @include tablet {
-    padding-inline: $space-24;
-  }
+    @include tablet {
+        padding-inline: $space-24;
+    }
 
-  &:hover {
-    background: $gray-100;
-  }
+    &:hover {
+        background: $gray-100;
+    }
 
-  &[aria-expanded='true'] {
-    color: $white;
-    background: $primary-500;
-  }
+    &[aria-expanded='true'] {
+        color: $white;
+        background: $primary-500;
+    }
 
-  &[aria-expanded='true'] .caret {
-    transform: rotate(180deg);
-  }
+    &[aria-expanded='true'] .caret {
+        transform: rotate(180deg);
+    }
 }
 
 .caret {
-  flex-shrink: 0;
+    flex-shrink: 0;
 }
 
 .categoryPanel {
-  width: 240px;
-  padding-block: $space-12;
+    width: 240px;
+    padding-block: $space-12;
 }
 
 .menuLinks {
-  margin-top: $space-12;
-  padding-top: $space-12;
-  border-top: 1px solid $gray-100;
+    margin-top: $space-12;
+    padding-top: $space-12;
+    border-top: 1px solid $gray-100;
 
-  @include desktop {
-    display: none;
-  }
+    @include desktop {
+        display: none;
+    }
 }
 
 .links {
-  display: none;
+    display: none;
 
-  @include desktop {
-    display: flex;
-    gap: $space-24;
-  }
+    @include desktop {
+        display: flex;
+        gap: $space-24;
+    }
 }
 
 .link {
-  display: flex;
-  gap: $space-6;
-  align-items: center;
+    display: flex;
+    gap: $space-6;
+    align-items: center;
 
-  @include text(body-sm);
+    @include text(body-sm);
 
-  color: $gray-600;
+    color: $gray-600;
 
-  &:hover {
-    color: $gray-900;
-  }
+    &:hover {
+        color: $gray-900;
+    }
 
-  &[aria-current='page'] {
-    @include text(body-sm, 500);
+    &[aria-current='page'] {
+        @include text(body-sm, 500);
 
-    color: $primary-500;
-  }
+        color: $primary-500;
+    }
 }
 
 .icon {
-  flex-shrink: 0;
+    flex-shrink: 0;
 }
 
 .phone {
-  display: flex;
-  gap: $space-4;
-  align-items: center;
+    display: flex;
+    gap: $space-4;
+    align-items: center;
 
-  @include text(body-sm);
+    @include text(body-sm);
 
-  color: $gray-900;
-  white-space: nowrap;
+    color: $gray-900;
+    white-space: nowrap;
 
-  @include tablet {
-    gap: $space-8;
+    @include tablet {
+        gap: $space-8;
 
-    @include text(body-lg);
-  }
+        @include text(body-lg);
+    }
 }

@@ -1,0 +1,34 @@
+@use '@/styles' as *;
+
+.banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 264px;
+    padding: $space-32;
+    color: $white;
+    text-align: center;
+    background: $secondary-800;
+    border-radius: $radius-md;
+}
+
+.title {
+    margin-block: $space-12 $space-8;
+
+    @include text(heading-02);
+
+    text-transform: uppercase;
+}
+
+.text {
+    margin-bottom: $space-24;
+
+    @include text(body-md);
+}
+
+.highlight {
+    @include text(body-md, 600);
+
+    color: $warning-500;
+}

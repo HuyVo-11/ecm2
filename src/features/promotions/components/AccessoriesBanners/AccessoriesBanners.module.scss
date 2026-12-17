@@ -1,0 +1,30 @@
+@use '@/styles' as *;
+
+// Side by side on tablet, one below the other on mobile and in the side column of the desktop
+.banners {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: $space-24;
+    height: 100%;
+
+    @include tablet {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @include desktop {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+// About the height of the loaded content
+.loading {
+    min-height: 716px;
+
+    @include tablet {
+        min-height: 428px;
+    }
+
+    @include desktop {
+        min-height: 716px;
+    }
+}

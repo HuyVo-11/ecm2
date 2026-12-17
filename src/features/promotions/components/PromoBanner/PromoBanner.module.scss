@@ -1,0 +1,87 @@
+@use '@/styles' as *;
+
+.banner {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: $space-24;
+    overflow: hidden;
+    color: $gray-900;
+    background: $gray-50;
+    border-radius: $radius-md;
+
+    // 324px: the text and the 44px before it
+    @include tablet {
+        grid-template-columns: 324px minmax(0, 1fr);
+        gap: 0;
+        align-items: center;
+        min-height: 336px;
+    }
+
+    &.isDark {
+        color: $white;
+        background: $gray-900;
+    }
+}
+
+.content {
+    padding: $space-24 $space-24 0;
+
+    @include tablet {
+        padding: ($space-40 + $space-4) 0 ($space-40 + $space-4) ($space-40 + $space-4);
+    }
+}
+
+.title {
+    margin-block: $space-8;
+
+    @include text(heading-03);
+
+    @include tablet {
+        @include text(heading-01);
+    }
+}
+
+.text {
+    margin-bottom: $space-24;
+
+    @include text(body-md);
+
+    color: $gray-700;
+
+    .isDark & {
+        color: $gray-500;
+    }
+}
+
+.figure {
+    position: relative;
+    justify-self: center;
+    padding: 0 $space-24 $space-24;
+
+    @include tablet {
+        justify-self: end;
+        padding: 0 ($space-40 + $space-4) 0 0;
+    }
+
+    @include desktop {
+        position: static;
+    }
+
+    .isImageFlush & {
+        place-self: end;
+        padding: 0;
+    }
+}
+
+// In the corner of the picture, on desktop in the corner of the banner
+.price {
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    @include desktop {
+        top: $space-24;
+        right: $space-24;
+    }
+}

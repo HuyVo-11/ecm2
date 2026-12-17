@@ -1,39 +1,39 @@
 @use '@/styles' as *;
 
 .topBar {
-  @include text(body-sm);
+    @include text(body-sm);
 
-  color: $white;
-  background: $secondary-700;
-  box-shadow: inset 0 -1px rgba($white, 0.16);
+    color: $white;
+    background: $secondary-700;
+    box-shadow: inset 0 -1px rgba($white, 0.16);
 }
 
 .inner {
-  @include container;
+    @include container;
 
-  display: flex;
-  gap: $space-24;
-  align-items: center;
-  justify-content: flex-end;
-  min-height: 52px;
-  padding-block: $space-12;
+    display: flex;
+    gap: $space-24;
+    align-items: center;
+    justify-content: flex-end;
+    min-height: 52px;
+    padding-block: $space-12;
 }
 
 .welcome {
-  display: none;
+    display: none;
 
-  @include desktop {
-    display: block;
-    margin-right: auto;
-  }
+    @include desktop {
+        display: block;
+        margin-right: auto;
+    }
 }
 
 .choices {
-  display: flex;
-  gap: $space-24;
+    display: flex;
+    gap: $space-24;
 
-  @include tablet {
-    padding-left: $space-24;
-    border-left: 1px solid rgba($white, 0.16);
-  }
+    @include tablet {
+        padding-left: $space-24;
+        border-left: 1px solid rgba($white, 0.16);
+    }
 }

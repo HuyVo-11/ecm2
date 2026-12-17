@@ -1,0 +1,106 @@
+@use '@/styles' as *;
+
+.wrapper {
+    padding-inline: $container-padding;
+}
+
+.banner {
+    display: flex;
+    flex-direction: column;
+    max-width: 1438px;
+    margin-inline: auto;
+    background: $primary-100;
+
+    @include tablet {
+        flex-direction: row;
+        gap: $space-24;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    @include desktop {
+        min-height: 424px;
+    }
+}
+
+// 72px at the sides in the design: a margin, because padding stops at 50px
+.content {
+    margin: $space-32 $space-24 0;
+
+    @include tablet {
+        flex: 0 1 424px;
+        margin: $space-40 0 $space-40 $space-40;
+    }
+
+    @include desktop {
+        margin-left: $space-64 + $space-8;
+    }
+}
+
+.title {
+    margin-top: $space-12;
+
+    @include text(heading-01);
+
+    color: $gray-900;
+
+    @include tablet {
+        @include text(display-05);
+    }
+
+    @include desktop {
+        @include text(display-03);
+    }
+}
+
+.text {
+    margin-block: $space-12 $space-24;
+
+    @include text(body-lg);
+
+    color: $gray-900;
+
+    @include desktop {
+        @include text(body-xxl);
+    }
+}
+
+.figure {
+    position: relative;
+    margin-inline: $space-24;
+
+    @include tablet {
+        flex: 0 1 536px;
+        margin-inline: 0 $space-40;
+    }
+
+    @include desktop {
+        margin-right: $space-40 + $space-4;
+    }
+}
+
+.price {
+    position: absolute;
+    top: $space-20;
+    left: 0;
+
+    // Sticks out of the picture, 35px below the top of the banner
+    @include desktop {
+        top: 35px;
+        left: -($space-24 + $space-4);
+    }
+}
+
+// About the height of the loaded content: on mobile the text and the picture, on tablet the higher of
+// the two; the picture shrinks with the page
+.loading {
+    min-height: calc(256px + min(424px, (100vw - 4 * #{$container-padding}) * 424 / 536));
+
+    @include tablet {
+        min-height: clamp(332px, (100vw - 152px) * 424 / 960, 424px);
+    }
+
+    @include desktop {
+        min-height: 424px;
+    }
+}

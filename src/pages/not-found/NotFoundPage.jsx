@@ -5,14 +5,16 @@ import PageContent from '@/components/PageContent/PageContent'
 
 import styles from './NotFoundPage.module.scss'
 
-export default function NotFoundPage() {
-  const { t } = useTranslation()
+const NotFoundPage = () => {
+    const { t } = useTranslation()
 
-  return (
-    <PageContent title={t('notFound.title')}>
-      <Link to="/" className={styles.homeLink}>
-        {t('notFound.homeLink')}
-      </Link>
-    </PageContent>
-  )
+    return (
+        <PageContent title={t('notFound.title')}>
+            <Link to="/" className={styles.homeLink}>
+                {t('notFound.homeLink')}
+            </Link>
+        </PageContent>
+    )
 }
+
+export default NotFoundPage

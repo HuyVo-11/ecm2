@@ -1,29 +1,29 @@
 @use '@/styles' as *;
 
 .logo {
-  display: inline-flex;
-  gap: $space-8;
-  align-items: center;
+    display: inline-flex;
+    gap: $space-8;
+    align-items: center;
 
-  @include text(logo);
+    @include text(logo);
 
-  color: $white;
+    color: $white;
 
-  &:hover {
-    opacity: 0.9;
-  }
+    &:hover {
+        opacity: 0.9;
+    }
 
-  &:focus-visible {
-    outline-color: $white;
-  }
+    &:focus-visible {
+        outline-color: $white;
+    }
 }
 
 .symbol {
-  flex-shrink: 0;
-  width: 48px;
-  height: 48px;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
 
-  &.hasAccent {
-    color: $primary-500;
-  }
+    &.hasAccent {
+        color: $primary-500;
+    }
 }

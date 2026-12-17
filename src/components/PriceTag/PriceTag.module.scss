@@ -1,35 +1,45 @@
 @use '@/styles' as *;
 
 .priceTag {
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: $space-4;
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: $space-4;
 
-  &.isAccent {
-    @include text(body-sm, 600);
+    &.isAccent {
+        @include text(body-sm, 600);
 
-    color: $secondary-500;
-  }
+        color: $secondary-500;
+    }
 
-  &.isTotal {
-    @include text(body-sm, 500);
+    &.isLarge {
+        @include text(body-lg, 600);
 
-    color: $gray-900;
-  }
+        color: $secondary-500;
+    }
 
-  &.isBoxed {
-    padding: $space-6 $space-12;
+    &.isTotal {
+        @include text(body-sm, 500);
 
-    @include text(body-md, 600);
+        color: $gray-900;
+    }
 
-    color: $gray-900;
-    background: $white;
-    border-radius: $radius-sm;
-  }
+    &.isBoxed {
+        padding: $space-6 $space-12;
+
+        @include text(body-md, 600);
+
+        color: $gray-900;
+        background: $white;
+        border-radius: $radius-sm;
+    }
 }
 
 .oldPrice {
-  @include text(body-sm);
+    @include text(body-sm);
 
-  color: $gray-400;
+    color: $gray-400;
+
+    .isLarge & {
+        @include text(body-lg);
+    }
 }

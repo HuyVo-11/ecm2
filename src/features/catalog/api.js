@@ -1,5 +1,5 @@
-import { getCategories } from '@/services/categories'
+import { getCategories, getShowcaseCategories } from '@/services/categories'
 
-export function fetchCategories() {
-  return getCategories()
-}
+export const fetchCategories = () => getCategories()
+
+export const fetchShowcaseCategories = () => getShowcaseCategories()

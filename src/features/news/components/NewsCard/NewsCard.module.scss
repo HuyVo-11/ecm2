@@ -1,0 +1,53 @@
+@use '@/styles' as *;
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: $space-24;
+    align-items: flex-start;
+    height: 100%;
+    padding: $space-20;
+    background: $white;
+    border-radius: $radius-md;
+    box-shadow: inset 0 0 0 1px $gray-100;
+
+    @include tablet {
+        padding: $space-32;
+    }
+}
+
+.imageLink {
+    width: 100%;
+}
+
+.image {
+    width: 100%;
+    aspect-ratio: 360 / 248;
+    object-fit: cover;
+    border-radius: $radius-sm;
+}
+
+// Grows, so the buttons of a row of cards line up
+.text {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    gap: $space-8;
+}
+
+.title {
+    @include text(body-lg, 500);
+
+    color: $gray-900;
+
+    &:hover {
+        color: $secondary-500;
+    }
+}
+
+.excerpt {
+    @include line-clamp(3);
+    @include text(body-md);
+
+    color: $gray-500;
+}

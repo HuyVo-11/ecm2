@@ -1,0 +1,54 @@
+@use '@/styles' as *;
+
+// Flex: keeps the margins of the content inside the background
+.section {
+    display: flex;
+    background: $secondary-700;
+}
+
+.inner {
+    @include container;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-block: $space-40;
+    text-align: center;
+
+    @include tablet {
+        margin-block: $space-48;
+    }
+
+    // 72px in the design: a margin, because padding stops at 50px
+    @include desktop {
+        margin-block: $space-64 + $space-8;
+    }
+}
+
+.title {
+    @include text(heading-03);
+
+    color: $white;
+
+    @include tablet {
+        @include text(heading-01);
+    }
+}
+
+.text {
+    max-width: 536px;
+    margin-block: $space-12 $space-32;
+
+    @include text(body-md);
+
+    color: rgba($white, 0.7);
+}
+
+// Takes no room: the logos below have their own
+.line {
+    width: 100%;
+    max-width: 424px;
+    margin-block: $space-32 -1px;
+    border: 0;
+    border-top: 1px solid rgba($white, 0.16);
+}

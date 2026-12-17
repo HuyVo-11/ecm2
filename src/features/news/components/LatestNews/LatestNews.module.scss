@@ -1,0 +1,49 @@
+@use '@/styles' as *;
+
+// Flex: keeps the margins of the content inside the background
+.section {
+    display: flex;
+    background: $gray-50;
+}
+
+.inner {
+    @include container;
+
+    margin-block: $space-40;
+
+    @include tablet {
+        margin-block: $space-48;
+    }
+
+    // 72px in the design: a margin, because padding stops at 50px
+    @include desktop {
+        margin-block: $space-64 + $space-8;
+    }
+}
+
+.articles {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: $space-24;
+
+    @include tablet {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @include desktop {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+// About the height of the loaded content
+.loading {
+    min-height: 1560px;
+
+    @include tablet {
+        min-height: 1080px;
+    }
+
+    @include desktop {
+        min-height: 566px;
+    }
+}

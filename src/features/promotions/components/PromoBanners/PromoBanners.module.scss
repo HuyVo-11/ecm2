@@ -1,0 +1,22 @@
+@use '@/styles' as *;
+
+// Side by side when each gets 540px, else one below the other
+.banners {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 540px), 1fr));
+    gap: $space-24;
+}
+
+// About the height of the loaded content: on mobile its texts take fewer lines as the page gets wider,
+// on tablet the banners get side by side at the same width as above
+.loading {
+    min-height: max(1041px, 1270px - 38vw);
+
+    @include tablet {
+        min-height: clamp(336px, (1152px - 100vw) * 999, 696px);
+    }
+
+    @include desktop {
+        min-height: 336px;
+    }
+}

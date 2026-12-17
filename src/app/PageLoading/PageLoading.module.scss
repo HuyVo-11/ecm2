@@ -1,8 +1,8 @@
 @use '@/styles' as *;
 
 .message {
-  @include container;
+    @include container;
 
-  padding-block: $space-32;
-  color: $gray-600;
+    padding-block: $space-32;
+    color: $gray-600;
 }

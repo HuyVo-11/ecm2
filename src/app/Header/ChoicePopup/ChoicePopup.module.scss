@@ -1,60 +1,60 @@
 @use '@/styles' as *;
 
 .button {
-  display: flex;
-  gap: $space-6;
-  align-items: center;
+    display: flex;
+    gap: $space-6;
+    align-items: center;
 
-  @include text(body-sm);
+    @include text(body-sm);
 
-  color: $white;
-  white-space: nowrap;
+    color: $white;
+    white-space: nowrap;
 
-  &:hover {
-    opacity: 0.8;
-  }
+    &:hover {
+        opacity: 0.8;
+    }
 
-  &:focus-visible {
-    outline-color: $white;
-  }
+    &:focus-visible {
+        outline-color: $white;
+    }
 
-  &[aria-expanded='true'] .caret {
-    transform: rotate(180deg);
-  }
+    &[aria-expanded='true'] .caret {
+        transform: rotate(180deg);
+    }
 }
 
 .panel {
-  width: 180px;
-  padding-block: $space-8;
+    width: 180px;
+    padding-block: $space-8;
 }
 
 .option {
-  @include menu-row;
+    @include menu-row;
 
-  &:hover {
-    background: $gray-50;
-  }
+    &:hover {
+        background: $gray-50;
+    }
 
-  &:focus-visible {
-    outline-offset: -2px;
-  }
+    &:focus-visible {
+        outline-offset: -2px;
+    }
 
-  &.isCurrent {
-    @include text(body-sm, 500);
+    &.isCurrent {
+        @include text(body-sm, 500);
 
-    color: $gray-900;
-  }
+        color: $gray-900;
+    }
 
-  &.isAccented {
-    color: $primary-500;
-  }
+    &.isAccented {
+        color: $primary-500;
+    }
 }
 
 .optionLabel {
-  flex-grow: 1;
+    flex-grow: 1;
 }
 
 .check {
-  flex-shrink: 0;
-  color: $primary-500;
+    flex-shrink: 0;
+    color: $primary-500;
 }

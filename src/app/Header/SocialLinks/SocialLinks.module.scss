@@ -1,33 +1,33 @@
 @use '@/styles' as *;
 
 .social {
-  display: none;
+    display: none;
 
-  @include tablet {
-    display: flex;
-    gap: $space-12;
-    align-items: center;
-    margin-right: auto;
-  }
+    @include tablet {
+        display: flex;
+        gap: $space-12;
+        align-items: center;
+        margin-right: auto;
+    }
 
-  @include desktop {
-    margin-right: 0;
-  }
+    @include desktop {
+        margin-right: 0;
+    }
 }
 
 .list {
-  display: flex;
-  gap: $space-12;
+    display: flex;
+    gap: $space-12;
 }
 
 .link {
-  display: block;
+    display: block;
 
-  &:hover {
-    opacity: 0.8;
-  }
+    &:hover {
+        opacity: 0.8;
+    }
 
-  &:focus-visible {
-    outline-color: $white;
-  }
+    &:focus-visible {
+        outline-color: $white;
+    }
 }

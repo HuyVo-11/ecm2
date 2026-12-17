@@ -1,0 +1,34 @@
+@use '@/styles' as *;
+
+.tag {
+    display: inline-block;
+    padding: $space-6 $space-12;
+
+    @include text(body-sm, 600);
+
+    text-transform: uppercase;
+    border-radius: $radius-xs;
+
+    &.isInfo {
+        color: $white;
+        background: $secondary-500;
+    }
+
+    &.isWarning {
+        color: $gray-900;
+        background: $warning-400;
+    }
+
+    &.isTranslucent {
+        color: $white;
+        background: rgba($white, 0.12);
+    }
+
+    &.isLarge {
+        padding: $space-8 $space-16;
+
+        @include text(body-md, 600);
+
+        text-transform: uppercase;
+    }
+}

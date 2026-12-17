@@ -1,0 +1,33 @@
+@use '@/styles' as *;
+
+.badge {
+    display: inline-block;
+    padding: $space-4 $space-10;
+
+    @include text(body-tiny, 600);
+
+    color: $white;
+    text-transform: uppercase;
+    border-radius: $radius-xs;
+
+    &.isWarning {
+        color: $gray-900;
+        background: $warning-400;
+    }
+
+    &.isDanger {
+        background: $danger-500;
+    }
+
+    &.isNeutral {
+        background: $gray-400;
+    }
+
+    &.isInfo {
+        background: $secondary-500;
+    }
+
+    &.isSuccess {
+        background: $success-500;
+    }
+}

@@ -1,86 +1,86 @@
 @use '@/styles' as *;
 
 .middleBar {
-  color: $white;
-  background: $secondary-700;
+    color: $white;
+    background: $secondary-700;
 }
 
 // Positioned: the cart and sign-in popups line up with it
 .inner {
-  @include container;
+    @include container;
 
-  position: relative;
-  display: flex;
-  flex-wrap: wrap;
-  gap: $space-16 $space-8;
-  align-items: center;
-  justify-content: space-between;
-  padding-block: $space-20;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-16 $space-8;
+    align-items: center;
+    justify-content: space-between;
+    padding-block: $space-20;
 
-  @include tablet {
-    flex-wrap: nowrap;
-    gap: $space-24;
-  }
+    @include tablet {
+        flex-wrap: nowrap;
+        gap: $space-24;
+    }
 }
 
 .search {
-  order: 1;
-  width: 100%;
+    order: 1;
+    width: 100%;
 
-  @include tablet {
-    order: 0;
-    max-width: 646px;
-  }
+    @include tablet {
+        order: 0;
+        max-width: 646px;
+    }
 }
 
 .actions {
-  display: flex;
-  flex-shrink: 0;
-  gap: $space-12;
+    display: flex;
+    flex-shrink: 0;
+    gap: $space-12;
 
-  @include tablet {
-    gap: $space-24;
-  }
+    @include tablet {
+        gap: $space-24;
+    }
 }
 
 .action {
-  position: relative;
-  display: block;
+    position: relative;
+    display: block;
 
-  &:hover {
-    opacity: 0.8;
-  }
+    &:hover {
+        opacity: 0.8;
+    }
 
-  &:focus-visible {
-    outline-color: $white;
-  }
+    &:focus-visible {
+        outline-color: $white;
+    }
 }
 
 .badge {
-  position: absolute;
-  top: -$space-4;
-  right: -$space-4;
-  display: grid;
-  place-items: center;
-  min-width: 20px;
-  height: 20px;
-  padding-inline: $space-4;
+    position: absolute;
+    top: -$space-4;
+    right: -$space-4;
+    display: grid;
+    place-items: center;
+    min-width: 20px;
+    height: 20px;
+    padding-inline: $space-4;
 
-  @include text(body-tiny, 600);
+    @include text(body-tiny, 600);
 
-  color: $secondary-700;
-  background: $white;
-  border-radius: $radius-full;
+    color: $secondary-700;
+    background: $white;
+    border-radius: $radius-full;
 }
 
 .cartPanel {
-  @include tablet {
-    width: 376px;
-  }
+    @include tablet {
+        width: 376px;
+    }
 }
 
 .signInPanel {
-  @include tablet {
-    width: 424px;
-  }
+    @include tablet {
+        width: 424px;
+    }
 }

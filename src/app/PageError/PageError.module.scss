@@ -1,15 +1,15 @@
 @use '@/styles' as *;
 
 .retry {
-  padding: $space-8 $space-24;
+    padding: $space-8 $space-24;
 
-  @include text(body-md, 600);
+    @include text(body-md, 600);
 
-  color: $white;
-  background: $secondary-700;
-  border-radius: $radius-sm;
+    color: $white;
+    background: $secondary-700;
+    border-radius: $radius-sm;
 
-  &:hover {
-    background: $secondary-800;
-  }
+    &:hover {
+        background: $secondary-800;
+    }
 }

@@ -1,0 +1,46 @@
+@use '@/styles' as *;
+
+.lists {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: $space-32 $gutter-tablet;
+
+    @include tablet {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @include desktop {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: $space-16;
+}
+
+.title {
+    @include text(body-md, 600);
+
+    text-transform: uppercase;
+}
+
+.products {
+    display: flex;
+    flex-direction: column;
+    gap: $space-16;
+}
+
+// About the height of the loaded content
+.loading {
+    min-height: 1640px;
+
+    @include tablet {
+        min-height: 800px;
+    }
+
+    @include desktop {
+        min-height: 384px;
+    }
+}

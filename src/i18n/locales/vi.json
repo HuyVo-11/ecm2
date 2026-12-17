@@ -1,144 +1,285 @@
 {
-  "common": { "shopNow": "Mua ngay" },
-  "home": { "title": "Trang chủ" },
-  "products": { "title": "Sản phẩm" },
-  "category": { "title": "Danh mục" },
-  "productDetail": { "title": "Chi tiết sản phẩm" },
-  "search": { "title": "Tìm kiếm" },
-  "cart": {
-    "title": "Giỏ hàng",
-    "summary": {
-      "title": "Giỏ hàng",
-      "quantity": "{{quantity}} x",
-      "remove": "Xóa {{name}} khỏi giỏ hàng",
-      "subtotal": "Tạm tính:",
-      "checkout": "Thanh toán ngay",
-      "viewCart": "Xem giỏ hàng",
-      "empty": "Giỏ hàng của bạn đang trống.",
-      "loadError": "Không tải được giỏ hàng."
+    "common": { "shopNow": "Mua ngay" },
+    "home": { "title": "Trang chủ" },
+    "products": {
+        "title": "Sản phẩm",
+        "browseAll": "Xem tất cả sản phẩm",
+        "view": "Xem {{name}}",
+        "empty": "Chưa có sản phẩm nào",
+        "loadError": "Không tải được sản phẩm.",
+        "bestDeals": {
+            "title": "Ưu đãi tốt nhất",
+            "endsIn": "Ưu đãi kết thúc sau",
+            "timeLeft": "{{days}} ngày : {{hours}} giờ : {{minutes}} phút : {{seconds}} giây",
+            "ended": "Ưu đãi đã kết thúc"
+        },
+        "featuredTitle": "Sản phẩm nổi bật",
+        "accessoriesTitle": "Phụ kiện máy tính",
+        "types": {
+            "all": "Tất cả sản phẩm",
+            "smartphone": "Điện thoại",
+            "laptop": "Laptop",
+            "headphone": "Tai nghe",
+            "tv": "TV",
+            "keyboardMouse": "Bàn phím & Chuột",
+            "webcam": "Webcam",
+            "printer": "Máy in"
+        },
+        "lists": {
+            "label": "Danh sách sản phẩm",
+            "flashSale": "Flash sale hôm nay",
+            "bestSellers": "Bán chạy nhất",
+            "topRated": "Đánh giá cao nhất",
+            "newArrival": "Hàng mới về"
+        }
+    },
+    "category": { "title": "Danh mục" },
+    "productDetail": { "title": "Chi tiết sản phẩm" },
+    "search": { "title": "Tìm kiếm" },
+    "cart": {
+        "title": "Giỏ hàng",
+        "add": "Thêm vào giỏ",
+        "addProduct": "Thêm vào giỏ: {{name}}",
+        "added": "Đã thêm {{name}} vào giỏ hàng.",
+        "summary": {
+            "title": "Giỏ hàng",
+            "quantity": "{{quantity}} x",
+            "remove": "Xóa {{name}} khỏi giỏ hàng",
+            "subtotal": "Tạm tính:",
+            "checkout": "Thanh toán ngay",
+            "viewCart": "Xem giỏ hàng",
+            "empty": "Giỏ hàng của bạn đang trống.",
+            "loadError": "Không tải được giỏ hàng."
+        }
+    },
+    "checkout": { "title": "Thanh toán" },
+    "account": { "title": "Tài khoản" },
+    "trackOrder": { "title": "Theo dõi đơn hàng" },
+    "compare": { "title": "So sánh sản phẩm" },
+    "wishlist": {
+        "title": "Yêu thích",
+        "save": "Lưu {{name}} vào danh sách yêu thích"
+    },
+    "support": { "title": "Hỗ trợ khách hàng" },
+    "help": { "title": "Trợ giúp" },
+    "about": { "title": "Về chúng tôi" },
+    "notFound": {
+        "title": "Không tìm thấy trang",
+        "homeLink": "Về trang chủ"
+    },
+    "announcement": {
+        "label": "Khuyến mãi",
+        "black": "Black",
+        "friday": "Friday",
+        "upTo": "Lên đến",
+        "off": "GIẢM GIÁ",
+        "close": "Đóng thông báo khuyến mãi"
+    },
+    "header": {
+        "navLabel": "Điều hướng chính",
+        "welcome": "Chào mừng bạn đến với cửa hàng trực tuyến Clicon.",
+        "followUs": "Theo dõi chúng tôi:",
+        "searchLabel": "Tìm kiếm sản phẩm",
+        "searchPlaceholder": "Tìm kiếm mọi thứ...",
+        "searchSubmit": "Tìm",
+        "cart": "Giỏ hàng",
+        "cartWithTotal": "Giỏ hàng, số sản phẩm: {{total}}",
+        "signIn": "Đăng nhập",
+        "allCategories": "Tất cả danh mục"
+    },
+    "languageMenu": {
+        "label": "Ngôn ngữ",
+        "vi": "Tiếng Việt",
+        "en": "English"
+    },
+    "currencyMenu": {
+        "label": "Tiền tệ",
+        "VND": "Đồng (VND)",
+        "USD": "Dollar (USD)"
+    },
+    "catalog": {
+        "categories": {
+            "computer-laptop": "Máy tính & Laptop",
+            "computer-accessories": "Phụ kiện máy tính",
+            "smartphone": "Điện thoại thông minh",
+            "headphone": "Tai nghe",
+            "mobile-accessories": "Phụ kiện điện thoại",
+            "gaming-console": "Máy chơi game",
+            "camera-photo": "Máy ảnh & Quay phim",
+            "tv-homes-appliances": "TV & Đồ gia dụng",
+            "watches-accessories": "Đồng hồ & Phụ kiện",
+            "gps-navigation": "GPS & Định vị",
+            "wearable-technology": "Thiết bị đeo thông minh"
+        },
+        "showcaseTitle": "Mua sắm theo danh mục",
+        "showcase": {
+            "computer-laptop": "Máy tính & Laptop",
+            "smartphone": "Điện thoại",
+            "headphone": "Tai nghe",
+            "computer-accessories": "Phụ kiện",
+            "camera-photo": "Máy ảnh & Quay phim",
+            "tv-homes-appliances": "TV & Gia dụng",
+            "gaming-console": "Máy chơi game",
+            "mobile-accessories": "Phụ kiện điện thoại"
+        },
+        "allBrands": "Tất cả",
+        "featuredTitle": { "smartphone": "Điện thoại nổi bật" },
+        "discount": "Giảm {{percent}}",
+        "discountText": { "smartphone": "Thoát khỏi ồn ào, đắm mình trong âm thanh kỳ diệu cùng tai nghe Xiaomi." },
+        "fallback": {
+            "category": "Danh mục khác",
+            "featuredTitle": "Sản phẩm nổi bật",
+            "discountText": "Khám phá các sản phẩm đang giảm giá."
+        },
+        "startingPrice": "Giá từ:",
+        "empty": "Chưa có danh mục nào.",
+        "loadError": "Không tải được danh mục."
+    },
+    "productCard": {
+        "badges": {
+            "discount": "Giảm {{percent}}",
+            "hot": "Hot",
+            "soldOut": "Hết hàng",
+            "bestDeals": "Ưu đãi tốt",
+            "sale": "Khuyến mãi"
+        }
+    },
+    "rating": { "label": "{{value}} trên {{total}} sao, số đánh giá: {{reviews}}" },
+    "carousel": {
+        "previous": "Trước",
+        "next": "Tiếp theo",
+        "goTo": "Hiện {{name}}"
+    },
+    "promotions": {
+        "empty": "Chưa có khuyến mãi nào.",
+        "loadError": "Không tải được khuyến mãi.",
+        "summerSales": "Khuyến mãi hè",
+        "hero": {
+            "label": "Nổi bật",
+            "empty": "Chưa có nội dung nổi bật nào.",
+            "loadError": "Không tải được nội dung nổi bật."
+        },
+        "xbox": {
+            "tag": "Nơi chơi game tuyệt nhất",
+            "title": "Xbox Consoles",
+            "text": "Giảm đến 50% cho một số trò chơi Xbox. Nhận 3 tháng PC Game Pass chỉ với $2 USD."
+        },
+        "macbook": {
+            "tag": "Tiết kiệm đến {{amount}}",
+            "title": "Macbook Pro",
+            "text": "Chip Apple M1 Max. Bộ nhớ hợp nhất 32GB, ổ cứng SSD 1TB"
+        },
+        "homepod": {
+            "tag": "Giới thiệu",
+            "title": "Apple Homepod Mini mới",
+            "text": "Đầy ắp cải tiến, HomePod mini mang đến trải nghiệm bất ngờ."
+        },
+        "xiaomi": {
+            "tag": "Sản phẩm mới",
+            "title": "Xiaomi Mi 11 Ultra 12GB+256GB",
+            "text": "*Dữ liệu từ phòng thí nghiệm nội bộ. Đo lường theo chuẩn ngành."
+        },
+        "pixel": {
+            "tag": "Giảm {{percent}}",
+            "title": "Google Pixel 6 Pro mới"
+        },
+        "flipbuds": { "title": "Xiaomi FlipBuds Pro" },
+        "earbuds": {
+            "title": "Xiaomi True Wireless Earbuds",
+            "text": "Thoát khỏi ồn ào, đắm mình trong âm thanh của tai nghe Xiaomi.",
+            "onlyFor": "Chỉ với:"
+        },
+        "electronics": {
+            "label": "Máy tính & phụ kiện",
+            "title": "Giảm {{percent}}",
+            "text": "Cho mọi sản phẩm điện tử",
+            "endsIn": "Ưu đãi kết thúc:",
+            "endDate": "Hết Giáng sinh"
+        },
+        "smartphones": {
+            "title": "Giảm {{percent}}",
+            "text": "chỉ dành cho <highlight>điện thoại</highlight>."
+        },
+        "services": {
+            "label": "Dịch vụ của chúng tôi",
+            "delivery": { "title": "Giao hàng nhanh nhất", "text": "Giao hàng trong 24 giờ" },
+            "returns": { "title": "Đổi trả trong 24 giờ", "text": "Đảm bảo hoàn tiền 100%" },
+            "payment": { "title": "Thanh toán bảo mật", "text": "Tiền của bạn luôn an toàn" },
+            "support": { "title": "Hỗ trợ 24/7", "text": "Liên hệ/nhắn tin trực tiếp" }
+        }
+    },
+    "news": {
+        "title": "Tin tức",
+        "latestTitle": "Tin tức mới nhất",
+        "author": "Tác giả",
+        "date": "Ngày đăng",
+        "comments": "Bình luận",
+        "readMore": "Đọc thêm",
+        "readMoreOf": "Đọc thêm: {{title}}",
+        "empty": "Chưa có tin tức nào.",
+        "loadError": "Không tải được tin tức."
+    },
+    "newsletter": {
+        "title": "Đăng ký nhận bản tin",
+        "text": "Nhận tin tức, sản phẩm mới và các ưu đãi mới nhất của chúng tôi qua email.",
+        "email": "Địa chỉ email",
+        "subscribe": "Đăng ký",
+        "empty": "Vui lòng nhập địa chỉ email.",
+        "invalid": "Địa chỉ email không hợp lệ.",
+        "unavailable": "Chức năng đăng ký nhận bản tin chưa khả dụng."
+    },
+    "price": { "withCurrency": "{{price}} {{currency}}" },
+    "auth": {
+        "signInTitle": "Đăng nhập vào tài khoản",
+        "email": "Địa chỉ email",
+        "password": "Mật khẩu",
+        "showPassword": "Hiện mật khẩu",
+        "hidePassword": "Ẩn mật khẩu",
+        "forgotPassword": "Quên mật khẩu",
+        "login": "Đăng nhập",
+        "noAccount": "Chưa có tài khoản",
+        "createAccount": "Tạo tài khoản",
+        "unavailable": {
+            "login": "Chức năng đăng nhập chưa khả dụng.",
+            "forgotPassword": "Chức năng lấy lại mật khẩu chưa khả dụng.",
+            "createAccount": "Chức năng tạo tài khoản chưa khả dụng."
+        }
+    },
+    "footer": {
+        "customerSupport": "Hỗ trợ khách hàng:",
+        "topCategoriesTitle": "Danh mục hàng đầu",
+        "topCategories": {
+            "computerLaptop": "Máy tính & Laptop",
+            "smartphone": "Điện thoại",
+            "headphone": "Tai nghe",
+            "accessories": "Phụ kiện",
+            "cameraPhoto": "Máy ảnh & Quay phim",
+            "tvHomes": "TV & Gia dụng"
+        },
+        "browseAll": "Xem tất cả sản phẩm",
+        "quickLinksTitle": "Liên kết nhanh",
+        "quickLinks": {
+            "products": "Mua sắm",
+            "cart": "Giỏ hàng",
+            "wishlist": "Yêu thích",
+            "compare": "So sánh",
+            "trackOrder": "Theo dõi đơn hàng",
+            "help": "Trợ giúp",
+            "about": "Về chúng tôi"
+        },
+        "downloadAppTitle": "Tải ứng dụng",
+        "getItNow": "Tải ngay",
+        "popularTagsTitle": "Thẻ phổ biến",
+        "copyright": "Clicon - Mẫu giao diện thương mại điện tử © 2021. Thiết kế bởi Templatecookie"
+    },
+    "loadState": {
+        "loading": "Đang tải…",
+        "retry": "Thử lại"
+    },
+    "pageLoading": { "message": "Đang tải…" },
+    "pageError": {
+        "title": "Đã xảy ra lỗi",
+        "message": "Không thể hiển thị trang này. Vui lòng thử lại.",
+        "retry": "Thử lại"
     }
-  },
-  "checkout": { "title": "Thanh toán" },
-  "account": { "title": "Tài khoản" },
-  "trackOrder": { "title": "Theo dõi đơn hàng" },
-  "compare": { "title": "So sánh sản phẩm" },
-  "wishlist": { "title": "Yêu thích" },
-  "support": { "title": "Hỗ trợ khách hàng" },
-  "help": { "title": "Trợ giúp" },
-  "about": { "title": "Về chúng tôi" },
-  "notFound": {
-    "title": "Không tìm thấy trang",
-    "homeLink": "Về trang chủ"
-  },
-  "announcement": {
-    "label": "Khuyến mãi",
-    "black": "Black",
-    "friday": "Friday",
-    "upTo": "Lên đến",
-    "off": "GIẢM GIÁ",
-    "close": "Đóng thông báo khuyến mãi"
-  },
-  "header": {
-    "navLabel": "Điều hướng chính",
-    "welcome": "Chào mừng bạn đến với cửa hàng trực tuyến Clicon.",
-    "followUs": "Theo dõi chúng tôi:",
-    "searchLabel": "Tìm kiếm sản phẩm",
-    "searchPlaceholder": "Tìm kiếm mọi thứ...",
-    "searchSubmit": "Tìm",
-    "cart": "Giỏ hàng",
-    "cartWithTotal": "Giỏ hàng, số sản phẩm: {{total}}",
-    "signIn": "Đăng nhập",
-    "allCategories": "Tất cả danh mục"
-  },
-  "languageMenu": {
-    "label": "Ngôn ngữ",
-    "vi": "Tiếng Việt",
-    "en": "English"
-  },
-  "currencyMenu": {
-    "label": "Tiền tệ",
-    "VND": "Đồng (VND)",
-    "USD": "Dollar (USD)"
-  },
-  "catalog": {
-    "categories": {
-      "computer-laptop": "Máy tính & Laptop",
-      "computer-accessories": "Phụ kiện máy tính",
-      "smartphone": "Điện thoại thông minh",
-      "headphone": "Tai nghe",
-      "mobile-accessories": "Phụ kiện điện thoại",
-      "gaming-console": "Máy chơi game",
-      "camera-photo": "Máy ảnh & Quay phim",
-      "tv-homes-appliances": "TV & Đồ gia dụng",
-      "watches-accessories": "Đồng hồ & Phụ kiện",
-      "gps-navigation": "GPS & Định vị",
-      "wearable-technology": "Thiết bị đeo thông minh"
-    },
-    "allBrands": "Tất cả",
-    "featuredTitle": { "smartphone": "Điện thoại nổi bật" },
-    "discount": "Giảm {{percent}}",
-    "discountText": { "smartphone": "Thoát khỏi ồn ào, đắm mình trong âm thanh kỳ diệu cùng tai nghe Xiaomi." },
-    "fallback": {
-      "category": "Danh mục khác",
-      "featuredTitle": "Sản phẩm nổi bật",
-      "discountText": "Khám phá các sản phẩm đang giảm giá."
-    },
-    "startingPrice": "Giá từ:",
-    "empty": "Chưa có danh mục nào.",
-    "loadError": "Không tải được danh mục."
-  },
-  "price": { "withCurrency": "{{price}} {{currency}}" },
-  "auth": {
-    "signInTitle": "Đăng nhập vào tài khoản",
-    "email": "Địa chỉ email",
-    "password": "Mật khẩu",
-    "showPassword": "Hiện mật khẩu",
-    "hidePassword": "Ẩn mật khẩu",
-    "forgotPassword": "Quên mật khẩu",
-    "login": "Đăng nhập",
-    "noAccount": "Chưa có tài khoản",
-    "createAccount": "Tạo tài khoản",
-    "unavailable": {
-      "login": "Chức năng đăng nhập chưa khả dụng.",
-      "forgotPassword": "Chức năng lấy lại mật khẩu chưa khả dụng.",
-      "createAccount": "Chức năng tạo tài khoản chưa khả dụng."
-    }
-  },
-  "footer": {
-    "customerSupport": "Hỗ trợ khách hàng:",
-    "topCategoriesTitle": "Danh mục hàng đầu",
-    "topCategories": {
-      "computerLaptop": "Máy tính & Laptop",
-      "smartphone": "Điện thoại",
-      "headphone": "Tai nghe",
-      "accessories": "Phụ kiện",
-      "cameraPhoto": "Máy ảnh & Quay phim",
-      "tvHomes": "TV & Gia dụng"
-    },
-    "browseAll": "Xem tất cả sản phẩm",
-    "quickLinksTitle": "Liên kết nhanh",
-    "quickLinks": {
-      "products": "Mua sắm",
-      "cart": "Giỏ hàng",
-      "wishlist": "Yêu thích",
-      "compare": "So sánh",
-      "trackOrder": "Theo dõi đơn hàng",
-      "help": "Trợ giúp",
-      "about": "Về chúng tôi"
-    },
-    "downloadAppTitle": "Tải ứng dụng",
-    "getItNow": "Tải ngay",
-    "popularTagsTitle": "Thẻ phổ biến",
-    "copyright": "Clicon - Mẫu giao diện thương mại điện tử © 2021. Thiết kế bởi Templatecookie"
-  },
-  "loadState": {
-    "loading": "Đang tải…",
-    "retry": "Thử lại"
-  },
-  "pageLoading": { "message": "Đang tải…" },
-  "pageError": {
-    "title": "Đã xảy ra lỗi",
-    "message": "Không thể hiển thị trang này. Vui lòng thử lại.",
-    "retry": "Thử lại"
-  }
 }

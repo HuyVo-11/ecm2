@@ -1,0 +1,29 @@
+@use '@/styles' as *;
+
+.cards {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: $space-24;
+    height: 100%;
+
+    @include tablet {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @include desktop {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+// About the height of the loaded content
+.loading {
+    min-height: 520px;
+
+    @include tablet {
+        min-height: 248px;
+    }
+
+    @include desktop {
+        min-height: 520px;
+    }
+}

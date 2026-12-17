@@ -1,0 +1,23 @@
+@use '@/styles' as *;
+
+// Two, four or six categories in view
+.track {
+    grid-auto-columns: calc((100% - #{$gutter-mobile}) / 2);
+    gap: $gutter-mobile;
+
+    @include tablet {
+        grid-auto-columns: calc((100% - 3 * #{$space-16}) / 4);
+        gap: $space-16;
+    }
+
+    // 18px between the cards in the design
+    @include desktop {
+        grid-auto-columns: calc((100% - 5 * #{$space-12 + $space-6}) / 6);
+        gap: $space-12 + $space-6;
+    }
+}
+
+// About the height of the loaded content
+.loading {
+    min-height: 236px;
+}

@@ -1,3 +1,3 @@
-export function getSubtotal(items) {
-  return items.reduce((total, { quantity, price }) => total + quantity * price, 0)
+export const getSubtotal = (items) => {
+    return items.reduce((total, { quantity, price }) => total + quantity * price, 0)
 }

@@ -1,0 +1,36 @@
+@use '@/styles' as *;
+
+.card {
+    display: flex;
+    gap: $space-12;
+    align-items: center;
+    min-height: 104px;
+    padding: $space-12;
+    border-radius: $radius-sm;
+    box-shadow: inset 0 0 0 1px $gray-100;
+
+    &:hover {
+        box-shadow: inset 0 0 0 1px $gray-300;
+    }
+}
+
+.image {
+    flex-shrink: 0;
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: $space-8;
+    min-width: 0;
+}
+
+.name {
+    @include line-clamp(2);
+    @include text(body-sm);
+
+    color: $gray-900;
+}

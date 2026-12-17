@@ -1,0 +1,32 @@
+@use '@/styles' as *;
+
+.region {
+    position: fixed;
+    right: $space-24;
+    bottom: $space-24;
+    left: $space-24;
+    z-index: $z-toast;
+    display: flex;
+    justify-content: center;
+    pointer-events: none;
+}
+
+.message {
+    display: flex;
+    gap: $space-12;
+    align-items: center;
+    max-width: 536px;
+    padding: $space-12 $space-20;
+
+    @include text(body-sm, 500);
+
+    color: $white;
+    background: $gray-900;
+    border-radius: $radius-md;
+    box-shadow: $shadow-dropdown;
+}
+
+.icon {
+    flex-shrink: 0;
+    color: $success-500;
+}

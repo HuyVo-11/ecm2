@@ -1,0 +1,58 @@
+@use '@/styles' as *;
+
+.button {
+    display: inline-grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    color: $gray-900;
+
+    // Three of them fit in the picture of a card that is half a phone wide
+    &.isOverlay {
+        width: 36px;
+        height: 36px;
+        background: $white;
+        border-radius: $radius-full;
+        box-shadow: 0 0 0 1px $gray-100;
+
+        @include tablet {
+            width: 48px;
+            height: 48px;
+        }
+    }
+
+    &.isSoft {
+        background: $primary-100;
+        border-radius: $radius-xs;
+    }
+
+    &.isAccent {
+        color: $white;
+        background: $primary-500;
+        border-radius: $radius-full;
+    }
+
+    &.isActive {
+        color: $white;
+        background: $primary-500;
+    }
+
+    // Not on touch screens, where it would stay after a tap and look like the active state
+    &:hover:not(:disabled) {
+        @media (hover: hover) {
+            color: $white;
+            background: $primary-500;
+        }
+    }
+
+    &.isAccent:hover:not(:disabled) {
+        background: $primary-600;
+    }
+
+    &:disabled {
+        color: $gray-400;
+        background: $gray-100;
+        cursor: not-allowed;
+    }
+}

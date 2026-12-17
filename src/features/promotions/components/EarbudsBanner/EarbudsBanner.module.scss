@@ -1,0 +1,55 @@
+@use '@/styles' as *;
+
+.banner {
+    display: flex;
+    flex-direction: column;
+    gap: $space-24;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 428px;
+    padding: $space-32;
+    text-align: center;
+    background: $warning-200;
+    border-radius: $radius-md;
+}
+
+// The earbuds; the picture is larger, with the shadow around them, and takes no more room
+.figure {
+    position: relative;
+    width: 108px;
+    height: 108px;
+}
+
+.image {
+    position: absolute;
+    inset: -$space-24;
+    width: 156px;
+    max-width: none;
+    height: 156px;
+}
+
+.title {
+    @include text(heading-02);
+
+    color: $gray-900;
+}
+
+.text {
+    margin-bottom: $space-4;
+
+    @include text(body-md);
+
+    color: $gray-700;
+}
+
+.price {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-8;
+    align-items: center;
+    justify-content: center;
+
+    @include text(body-sm);
+
+    color: $gray-700;
+}

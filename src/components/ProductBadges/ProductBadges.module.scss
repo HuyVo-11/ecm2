@@ -1,0 +1,13 @@
+@use '@/styles' as *;
+
+.badges {
+    position: absolute;
+    top: $space-12;
+    left: $space-12;
+    z-index: $z-raised;
+    display: flex;
+    flex-direction: column;
+    gap: $space-8;
+    align-items: flex-start;
+    pointer-events: none;
+}

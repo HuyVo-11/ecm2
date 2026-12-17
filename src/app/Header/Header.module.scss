@@ -2,6 +2,6 @@
 
 // Own stacking context: the popups stay above the page
 .header {
-  position: relative;
-  z-index: $z-header;
+    position: relative;
+    z-index: $z-header;
 }

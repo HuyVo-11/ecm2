@@ -1,0 +1,48 @@
+@use '@/styles' as *;
+
+.card {
+    position: relative;
+    display: grid;
+    grid-template-columns: 160px minmax(0, 1fr);
+    min-height: 248px;
+    padding-left: $space-24;
+    overflow: hidden;
+    color: $white;
+    background: $gray-900;
+    border-radius: $radius-lg;
+
+    @include desktop {
+        padding-left: $space-40;
+    }
+}
+
+.content {
+    z-index: $z-raised;
+    align-self: center;
+    padding-block: $space-24;
+}
+
+.label {
+    @include text(label-03);
+
+    color: $warning-500;
+}
+
+.title {
+    margin-block: $space-8 $space-20;
+
+    @include text(heading-03);
+}
+
+// In the bottom right corner; at full size it starts 12px before the end of the text block
+.image {
+    place-self: end;
+    width: 236px;
+    max-width: calc(100% + #{$space-12});
+}
+
+.tag {
+    position: absolute;
+    top: $space-24;
+    right: $space-24;
+}

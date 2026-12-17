@@ -1,0 +1,13 @@
+@use '@/styles' as *;
+
+.logos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-8 $space-24;
+    justify-content: center;
+    opacity: 0.5;
+
+    @include tablet {
+        column-gap: $space-48;
+    }
+}

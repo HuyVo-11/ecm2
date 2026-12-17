@@ -1,0 +1,11 @@
+@use '@/styles' as *;
+
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: $space-24;
+
+    @include desktop {
+        grid-template-columns: minmax(0, 1fr) 424px;
+    }
+}

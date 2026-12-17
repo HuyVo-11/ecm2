@@ -1,0 +1,9 @@
+@use '@/styles' as *;
+
+.empty {
+    padding: $space-8 $space-16;
+
+    @include text(body-sm);
+
+    color: $gray-600;
+}

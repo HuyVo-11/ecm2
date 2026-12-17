@@ -1,0 +1,25 @@
+@use '@/styles' as *;
+
+.countdown {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-8 $space-12;
+    align-items: center;
+}
+
+.label {
+    @include text(body-sm);
+
+    color: $gray-900;
+}
+
+.time {
+    padding: $space-6 $space-12;
+
+    @include text(body-md);
+
+    color: $gray-900;
+    background: $warning-300;
+    border-radius: $radius-xs;
+    font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,65 @@
+@use '@/styles' as *;
+
+.card {
+    position: relative;
+    display: grid;
+    gap: $space-24;
+    align-content: start;
+    height: 100%;
+    padding: $space-16;
+
+    @include tablet {
+        grid-template-columns: 280px minmax(0, 1fr);
+        align-items: center;
+        padding: $space-24;
+    }
+
+    @include desktop {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+.imageLink {
+    justify-self: center;
+}
+
+.image {
+    aspect-ratio: 280 / 268;
+    object-fit: contain;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: $space-8;
+}
+
+.name {
+    @include line-clamp(2);
+    @include text(body-md);
+
+    color: $gray-900;
+
+    &:hover {
+        color: $secondary-500;
+    }
+}
+
+.description {
+    @include text(body-sm);
+
+    color: $gray-600;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-8;
+    margin-top: $space-16;
+}
+
+// In a narrow card the button gets a row of its own
+.addToCart {
+    flex: 1 1 min-content;
+    white-space: nowrap;
+}

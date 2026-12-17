@@ -1,0 +1,103 @@
+@use '@/styles' as *;
+
+.product {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: $space-12;
+
+    @include tablet {
+        padding: $space-16;
+    }
+
+    &.isCard {
+        gap: $space-16;
+        border-radius: $radius-sm;
+        box-shadow: inset 0 0 0 1px $gray-100;
+
+        @include tablet {
+            gap: $space-24;
+        }
+    }
+
+    &.isCell {
+        gap: $space-8;
+    }
+
+    &.isCard:hover,
+    &.isCard:has(:focus-visible) {
+        box-shadow:
+            inset 0 0 0 1px $gray-100,
+            $shadow-card;
+    }
+}
+
+.media {
+    position: relative;
+}
+
+.image {
+    width: 100%;
+    aspect-ratio: 202 / 172;
+    object-fit: contain;
+
+    .isCard & {
+        max-height: 172px;
+    }
+
+    .isCell & {
+        aspect-ratio: 216 / 188;
+        max-height: 188px;
+    }
+}
+
+// The layer lets clicks through to the picture link below it; only its buttons take them
+.actions {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    gap: $space-8;
+    align-items: flex-end;
+    justify-content: center;
+    pointer-events: none;
+
+    @media (hover: hover) {
+        align-items: center;
+        background: rgba($gray-900, 0.2);
+        opacity: 0;
+
+        .product:hover &,
+        .product:has(:focus-visible) & {
+            opacity: 1;
+        }
+    }
+
+    @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+        transition: opacity $duration-fast $easing-standard;
+    }
+
+    > * {
+        pointer-events: auto;
+    }
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: $space-8;
+}
+
+.name {
+    @include line-clamp(2);
+
+    min-height: $space-40;
+
+    @include text(body-sm);
+
+    color: $gray-900;
+
+    &:hover {
+        color: $secondary-500;
+    }
+}

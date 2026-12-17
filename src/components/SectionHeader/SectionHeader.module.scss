@@ -1,0 +1,84 @@
+@use '@/styles' as *;
+
+.header {
+    display: flex;
+    flex-direction: column;
+    gap: $space-12;
+    align-items: flex-start;
+    margin-bottom: $space-24;
+
+    @include tablet {
+        flex-flow: row wrap;
+        column-gap: $space-24;
+        align-items: center;
+        min-height: 36px;
+    }
+
+    &.isCentered {
+        justify-content: center;
+
+        @include tablet {
+            margin-bottom: $space-40;
+        }
+    }
+}
+
+.title {
+    @include text(heading-03);
+
+    .isCentered & {
+        width: 100%;
+        text-align: center;
+
+        @include tablet {
+            @include text(heading-01);
+        }
+    }
+}
+
+.content {
+    min-width: 0;
+    max-width: 100%;
+
+    &.isAtEnd {
+        @include tablet {
+            margin-inline-start: auto;
+        }
+    }
+}
+
+.link {
+    display: inline-flex;
+    gap: $space-8;
+    align-items: center;
+
+    @include text(body-sm, 600);
+
+    @include tablet {
+        margin-inline-start: auto;
+
+        .isAtEnd + & {
+            margin-inline-start: 0;
+        }
+    }
+
+    &.isPrimary {
+        color: $primary-500;
+
+        &:hover {
+            color: $primary-600;
+        }
+    }
+
+    &.isSecondary {
+        color: $secondary-500;
+
+        &:hover {
+            color: $secondary-600;
+        }
+    }
+}
+
+.arrow {
+    flex-shrink: 0;
+}

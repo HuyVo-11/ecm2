@@ -1,144 +1,285 @@
 {
-  "common": { "shopNow": "Shop now" },
-  "home": { "title": "Home" },
-  "products": { "title": "Products" },
-  "category": { "title": "Category" },
-  "productDetail": { "title": "Product details" },
-  "search": { "title": "Search" },
-  "cart": {
-    "title": "Cart",
-    "summary": {
-      "title": "Shopping Cart",
-      "quantity": "{{quantity}} x",
-      "remove": "Remove {{name}} from the cart",
-      "subtotal": "Sub-Total:",
-      "checkout": "Checkout now",
-      "viewCart": "View cart",
-      "empty": "Your cart is empty.",
-      "loadError": "Your cart cannot be loaded."
+    "common": { "shopNow": "Shop now" },
+    "home": { "title": "Home" },
+    "products": {
+        "title": "Products",
+        "browseAll": "Browse all products",
+        "view": "View {{name}}",
+        "empty": "No products yet",
+        "loadError": "The products cannot be loaded.",
+        "bestDeals": {
+            "title": "Best Deals",
+            "endsIn": "Deals end in",
+            "timeLeft": "{{days}}d : {{hours}}h : {{minutes}}m : {{seconds}}s",
+            "ended": "Deals have ended"
+        },
+        "featuredTitle": "Featured Products",
+        "accessoriesTitle": "Computer Accessories",
+        "types": {
+            "all": "All Product",
+            "smartphone": "Smart Phone",
+            "laptop": "Laptop",
+            "headphone": "Headphone",
+            "tv": "TV",
+            "keyboardMouse": "Keyboard & Mouse",
+            "webcam": "Webcam",
+            "printer": "Printer"
+        },
+        "lists": {
+            "label": "Product lists",
+            "flashSale": "Flash sale today",
+            "bestSellers": "Best sellers",
+            "topRated": "Top rated",
+            "newArrival": "New arrival"
+        }
+    },
+    "category": { "title": "Category" },
+    "productDetail": { "title": "Product details" },
+    "search": { "title": "Search" },
+    "cart": {
+        "title": "Cart",
+        "add": "Add to cart",
+        "addProduct": "Add to cart: {{name}}",
+        "added": "{{name}} was added to the cart.",
+        "summary": {
+            "title": "Shopping Cart",
+            "quantity": "{{quantity}} x",
+            "remove": "Remove {{name}} from the cart",
+            "subtotal": "Sub-Total:",
+            "checkout": "Checkout now",
+            "viewCart": "View cart",
+            "empty": "Your cart is empty.",
+            "loadError": "Your cart cannot be loaded."
+        }
+    },
+    "checkout": { "title": "Checkout" },
+    "account": { "title": "Account" },
+    "trackOrder": { "title": "Track order" },
+    "compare": { "title": "Compare" },
+    "wishlist": {
+        "title": "Wishlist",
+        "save": "Save {{name}} to the wishlist"
+    },
+    "support": { "title": "Customer support" },
+    "help": { "title": "Need help" },
+    "about": { "title": "About us" },
+    "notFound": {
+        "title": "Page not found",
+        "homeLink": "Back to home"
+    },
+    "announcement": {
+        "label": "Promotion",
+        "black": "Black",
+        "friday": "Friday",
+        "upTo": "Up to",
+        "off": "OFF",
+        "close": "Close the promotion"
+    },
+    "header": {
+        "navLabel": "Main navigation",
+        "welcome": "Welcome to Clicon online eCommerce store.",
+        "followUs": "Follow us:",
+        "searchLabel": "Search for products",
+        "searchPlaceholder": "Search for anything...",
+        "searchSubmit": "Search",
+        "cart": "Shopping cart",
+        "cartWithTotal": "Shopping cart, number of products: {{total}}",
+        "signIn": "Sign in",
+        "allCategories": "All Category"
+    },
+    "languageMenu": {
+        "label": "Language",
+        "vi": "Tiếng Việt",
+        "en": "English"
+    },
+    "currencyMenu": {
+        "label": "Currency",
+        "VND": "Đồng (VND)",
+        "USD": "Dollar (USD)"
+    },
+    "catalog": {
+        "categories": {
+            "computer-laptop": "Computer & Laptop",
+            "computer-accessories": "Computer Accessories",
+            "smartphone": "SmartPhone",
+            "headphone": "Headphone",
+            "mobile-accessories": "Mobile Accessories",
+            "gaming-console": "Gaming Console",
+            "camera-photo": "Camera & Photo",
+            "tv-homes-appliances": "TV & Homes Appliances",
+            "watches-accessories": "Watches & Accessories",
+            "gps-navigation": "GPS & Navigation",
+            "wearable-technology": "Wearable Technology"
+        },
+        "showcaseTitle": "Shop with Categories",
+        "showcase": {
+            "computer-laptop": "Computer & Laptop",
+            "smartphone": "SmartPhone",
+            "headphone": "Headphones",
+            "computer-accessories": "Accessories",
+            "camera-photo": "Camera & Photo",
+            "tv-homes-appliances": "TV & Homes",
+            "gaming-console": "Gaming Console",
+            "mobile-accessories": "Mobile Accessories"
+        },
+        "allBrands": "All",
+        "featuredTitle": { "smartphone": "Featured phones" },
+        "discount": "{{percent}} Discount",
+        "discountText": { "smartphone": "Escape the noise, It's time to hear the magic with Xiaomi Earbuds." },
+        "fallback": {
+            "category": "Other category",
+            "featuredTitle": "Featured products",
+            "discountText": "Discover the discounted products."
+        },
+        "startingPrice": "Starting price:",
+        "empty": "There are no categories yet.",
+        "loadError": "The categories cannot be loaded."
+    },
+    "productCard": {
+        "badges": {
+            "discount": "{{percent}} off",
+            "hot": "Hot",
+            "soldOut": "Sold out",
+            "bestDeals": "Best deals",
+            "sale": "Sale"
+        }
+    },
+    "rating": { "label": "{{value}} out of {{total}} stars, number of reviews: {{reviews}}" },
+    "carousel": {
+        "previous": "Previous",
+        "next": "Next",
+        "goTo": "Show {{name}}"
+    },
+    "promotions": {
+        "empty": "There are no promotions yet.",
+        "loadError": "The promotions cannot be loaded.",
+        "summerSales": "Summer sales",
+        "hero": {
+            "label": "Highlights",
+            "empty": "There are no highlights yet.",
+            "loadError": "The highlights cannot be loaded."
+        },
+        "xbox": {
+            "tag": "The best place to play",
+            "title": "Xbox Consoles",
+            "text": "Save up to 50% on select Xbox games. Get 3 months of PC Game Pass for $2 USD."
+        },
+        "macbook": {
+            "tag": "Save up to {{amount}}",
+            "title": "Macbook Pro",
+            "text": "Apple M1 Max Chip. 32GB Unified Memory, 1TB SSD Storage"
+        },
+        "homepod": {
+            "tag": "Introducing",
+            "title": "New Apple Homepod Mini",
+            "text": "Jam-packed with innovation, HomePod mini delivers unexpectedly."
+        },
+        "xiaomi": {
+            "tag": "Introducing new",
+            "title": "Xiaomi Mi 11 Ultra 12GB+256GB",
+            "text": "*Data provided by internal laboratories. Industry measurement."
+        },
+        "pixel": {
+            "tag": "{{percent}} off",
+            "title": "New Google Pixel 6 Pro"
+        },
+        "flipbuds": { "title": "Xiaomi FlipBuds Pro" },
+        "earbuds": {
+            "title": "Xiaomi True Wireless Earbuds",
+            "text": "Escape the noise, It's time to hear the magic with Xiaomi Earbuds.",
+            "onlyFor": "Only for:"
+        },
+        "electronics": {
+            "label": "Computer & accessories",
+            "title": "{{percent}} Discount",
+            "text": "For all electronics products",
+            "endsIn": "Offers ends in:",
+            "endDate": "Ends of Christmas"
+        },
+        "smartphones": {
+            "title": "{{percent}} discount",
+            "text": "only for <highlight>SmartPhone</highlight> product."
+        },
+        "services": {
+            "label": "Our services",
+            "delivery": { "title": "Fastest delivery", "text": "Delivery in 24/H" },
+            "returns": { "title": "24 hours return", "text": "100% money-back guarantee" },
+            "payment": { "title": "Secure payment", "text": "Your money is safe" },
+            "support": { "title": "Support 24/7", "text": "Live contact/message" }
+        }
+    },
+    "news": {
+        "title": "News",
+        "latestTitle": "Latest News",
+        "author": "Author",
+        "date": "Date",
+        "comments": "Comments",
+        "readMore": "Read more",
+        "readMoreOf": "Read more: {{title}}",
+        "empty": "There are no news yet.",
+        "loadError": "The news cannot be loaded."
+    },
+    "newsletter": {
+        "title": "Subscribe to our newsletter",
+        "text": "Praesent fringilla erat a lacinia egestas. Donec vehicula tempor libero et cursus. Donec non quam urna. Quisque vitae porta ipsum.",
+        "email": "Email address",
+        "subscribe": "Subscribe",
+        "empty": "Enter your email address.",
+        "invalid": "This email address is not valid.",
+        "unavailable": "Subscription is not available yet."
+    },
+    "price": { "withCurrency": "{{price}} {{currency}}" },
+    "auth": {
+        "signInTitle": "Sign in to your account",
+        "email": "Email Address",
+        "password": "Password",
+        "showPassword": "Show the password",
+        "hidePassword": "Hide the password",
+        "forgotPassword": "Forgot password",
+        "login": "Login",
+        "noAccount": "Don't have account",
+        "createAccount": "Create account",
+        "unavailable": {
+            "login": "Login is not available yet.",
+            "forgotPassword": "Password recovery is not available yet.",
+            "createAccount": "Creating an account is not available yet."
+        }
+    },
+    "footer": {
+        "customerSupport": "Customer Supports:",
+        "topCategoriesTitle": "Top category",
+        "topCategories": {
+            "computerLaptop": "Computer & Laptop",
+            "smartphone": "SmartPhone",
+            "headphone": "Headphone",
+            "accessories": "Accessories",
+            "cameraPhoto": "Camera & Photo",
+            "tvHomes": "TV & Homes"
+        },
+        "browseAll": "Browse all products",
+        "quickLinksTitle": "Quick links",
+        "quickLinks": {
+            "products": "Shop product",
+            "cart": "Shopping cart",
+            "wishlist": "Wishlist",
+            "compare": "Compare",
+            "trackOrder": "Track order",
+            "help": "Customer help",
+            "about": "About us"
+        },
+        "downloadAppTitle": "Download app",
+        "getItNow": "Get it now",
+        "popularTagsTitle": "Popular tag",
+        "copyright": "Clicon - eCommerce Template © 2021. Design by Templatecookie"
+    },
+    "loadState": {
+        "loading": "Loading…",
+        "retry": "Retry"
+    },
+    "pageLoading": { "message": "Loading…" },
+    "pageError": {
+        "title": "Something went wrong",
+        "message": "This page cannot be displayed. Please try again.",
+        "retry": "Retry"
     }
-  },
-  "checkout": { "title": "Checkout" },
-  "account": { "title": "Account" },
-  "trackOrder": { "title": "Track order" },
-  "compare": { "title": "Compare" },
-  "wishlist": { "title": "Wishlist" },
-  "support": { "title": "Customer support" },
-  "help": { "title": "Need help" },
-  "about": { "title": "About us" },
-  "notFound": {
-    "title": "Page not found",
-    "homeLink": "Back to home"
-  },
-  "announcement": {
-    "label": "Promotion",
-    "black": "Black",
-    "friday": "Friday",
-    "upTo": "Up to",
-    "off": "OFF",
-    "close": "Close the promotion"
-  },
-  "header": {
-    "navLabel": "Main navigation",
-    "welcome": "Welcome to Clicon online eCommerce store.",
-    "followUs": "Follow us:",
-    "searchLabel": "Search for products",
-    "searchPlaceholder": "Search for anything...",
-    "searchSubmit": "Search",
-    "cart": "Shopping cart",
-    "cartWithTotal": "Shopping cart, number of products: {{total}}",
-    "signIn": "Sign in",
-    "allCategories": "All Category"
-  },
-  "languageMenu": {
-    "label": "Language",
-    "vi": "Tiếng Việt",
-    "en": "English"
-  },
-  "currencyMenu": {
-    "label": "Currency",
-    "VND": "Đồng (VND)",
-    "USD": "Dollar (USD)"
-  },
-  "catalog": {
-    "categories": {
-      "computer-laptop": "Computer & Laptop",
-      "computer-accessories": "Computer Accessories",
-      "smartphone": "SmartPhone",
-      "headphone": "Headphone",
-      "mobile-accessories": "Mobile Accessories",
-      "gaming-console": "Gaming Console",
-      "camera-photo": "Camera & Photo",
-      "tv-homes-appliances": "TV & Homes Appliances",
-      "watches-accessories": "Watches & Accessories",
-      "gps-navigation": "GPS & Navigation",
-      "wearable-technology": "Wearable Technology"
-    },
-    "allBrands": "All",
-    "featuredTitle": { "smartphone": "Featured phones" },
-    "discount": "{{percent}} Discount",
-    "discountText": { "smartphone": "Escape the noise, It's time to hear the magic with Xiaomi Earbuds." },
-    "fallback": {
-      "category": "Other category",
-      "featuredTitle": "Featured products",
-      "discountText": "Discover the discounted products."
-    },
-    "startingPrice": "Starting price:",
-    "empty": "There are no categories yet.",
-    "loadError": "The categories cannot be loaded."
-  },
-  "price": { "withCurrency": "{{price}} {{currency}}" },
-  "auth": {
-    "signInTitle": "Sign in to your account",
-    "email": "Email Address",
-    "password": "Password",
-    "showPassword": "Show the password",
-    "hidePassword": "Hide the password",
-    "forgotPassword": "Forgot password",
-    "login": "Login",
-    "noAccount": "Don't have account",
-    "createAccount": "Create account",
-    "unavailable": {
-      "login": "Login is not available yet.",
-      "forgotPassword": "Password recovery is not available yet.",
-      "createAccount": "Creating an account is not available yet."
-    }
-  },
-  "footer": {
-    "customerSupport": "Customer Supports:",
-    "topCategoriesTitle": "Top category",
-    "topCategories": {
-      "computerLaptop": "Computer & Laptop",
-      "smartphone": "SmartPhone",
-      "headphone": "Headphone",
-      "accessories": "Accessories",
-      "cameraPhoto": "Camera & Photo",
-      "tvHomes": "TV & Homes"
-    },
-    "browseAll": "Browse all products",
-    "quickLinksTitle": "Quick links",
-    "quickLinks": {
-      "products": "Shop product",
-      "cart": "Shopping cart",
-      "wishlist": "Wishlist",
-      "compare": "Compare",
-      "trackOrder": "Track order",
-      "help": "Customer help",
-      "about": "About us"
-    },
-    "downloadAppTitle": "Download app",
-    "getItNow": "Get it now",
-    "popularTagsTitle": "Popular tag",
-    "copyright": "Clicon - eCommerce Template © 2021. Design by Templatecookie"
-  },
-  "loadState": {
-    "loading": "Loading…",
-    "retry": "Retry"
-  },
-  "pageLoading": { "message": "Loading…" },
-  "pageError": {
-    "title": "Something went wrong",
-    "message": "This page cannot be displayed. Please try again.",
-    "retry": "Retry"
-  }
 }

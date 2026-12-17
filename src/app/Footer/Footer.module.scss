@@ -2,72 +2,72 @@
 
 // Flex: keeps the margins of the columns inside the dark background
 .footer {
-  display: flex;
-  flex-direction: column;
-  background: $gray-900;
+    display: flex;
+    flex-direction: column;
+    background: $gray-900;
 }
 
 .columns {
-  @include container;
+    @include container;
 
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: $space-40 $gutter-mobile;
-  margin-block: $space-48;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: $space-40 $gutter-mobile;
+    margin-block: $space-48;
 
-  // 72px in the design: a margin, because padding stops at 50px
-  @include tablet {
-    column-gap: $gutter-tablet;
-    margin-block: $space-64 + $space-8;
-  }
+    // 72px in the design: a margin, because padding stops at 50px
+    @include tablet {
+        column-gap: $gutter-tablet;
+        margin-block: $space-64 + $space-8;
+    }
 
-  // Column widths of the design at 1320px
-  @include desktop {
-    grid-template-columns: 312fr 212fr 212fr 176px 312fr;
-    column-gap: $gutter-desktop;
-  }
+    // Column widths of the design at 1320px
+    @include desktop {
+        grid-template-columns: 312fr 212fr 212fr 176px 312fr;
+        column-gap: $gutter-desktop;
+    }
 }
 
 .browseAll {
-  display: inline-flex;
-  gap: $space-8;
-  align-items: center;
-  min-height: 32px;
+    display: inline-flex;
+    gap: $space-8;
+    align-items: center;
+    min-height: 32px;
 
-  @include text(body-sm, 500);
+    @include text(body-sm, 500);
 
-  color: $warning-500;
+    color: $warning-500;
 
-  &:hover {
-    color: $warning-300;
-  }
+    &:hover {
+        color: $warning-300;
+    }
 
-  &:focus-visible {
-    outline-color: $white;
-  }
+    &:focus-visible {
+        outline-color: $white;
+    }
 }
 
 .arrow {
-  flex-shrink: 0;
+    flex-shrink: 0;
 }
 
 .stores {
-  display: flex;
-  flex-direction: column;
-  gap: $space-12;
+    display: flex;
+    flex-direction: column;
+    gap: $space-12;
 }
 
 .bottom {
-  border-top: 1px solid $gray-800;
+    border-top: 1px solid $gray-800;
 }
 
 .copyright {
-  @include container;
+    @include container;
 
-  padding-block: $space-24;
+    padding-block: $space-24;
 
-  @include text(body-sm);
+    @include text(body-sm);
 
-  color: $gray-300;
-  text-align: center;
+    color: $gray-300;
+    text-align: center;
 }

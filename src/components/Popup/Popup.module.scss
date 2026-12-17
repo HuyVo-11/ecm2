@@ -1,33 +1,33 @@
 @use '@/styles' as *;
 
 .isAnchor {
-  position: relative;
+    position: relative;
 }
 
 .panel {
-  @include popup-surface($radius-sm);
+    @include popup-surface($radius-sm);
 
-  position: absolute;
-  top: calc(100% + #{$space-8});
-  z-index: $z-dropdown;
-  color: $gray-900;
+    position: absolute;
+    top: calc(100% + #{$space-8});
+    z-index: $z-dropdown;
+    color: $gray-900;
 
-  &.isAlignedStart {
-    left: 0;
-  }
-
-  &.isAlignedEnd {
-    right: 0;
-  }
-
-  &.isAlignedToContainer {
-    top: 100%;
-    right: $container-padding;
-    left: $container-padding;
-    border-radius: $radius-md;
-
-    @include tablet {
-      left: auto;
+    &.isAlignedStart {
+        left: 0;
     }
-  }
+
+    &.isAlignedEnd {
+        right: 0;
+    }
+
+    &.isAlignedToContainer {
+        top: 100%;
+        right: $container-padding;
+        left: $container-padding;
+        border-radius: $radius-md;
+
+        @include tablet {
+            left: auto;
+        }
+    }
 }

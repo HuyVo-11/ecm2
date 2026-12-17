@@ -1,0 +1,44 @@
+@use '@/styles' as *;
+
+// Distance between the sections
+@mixin section-gap {
+    display: flex;
+    flex-direction: column;
+    gap: $space-40;
+
+    @include tablet {
+        gap: $space-48;
+    }
+
+    @include desktop {
+        gap: $space-64 + $space-8;
+    }
+}
+
+.page {
+    @include section-gap;
+
+    position: relative;
+    padding-top: $space-24;
+}
+
+.group {
+    @include container;
+    @include section-gap;
+}
+
+.top {
+    display: flex;
+    flex-direction: column;
+    gap: $space-24;
+}
+
+// For screen readers only: the design has no page title
+.hiddenTitle {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    white-space: nowrap;
+    clip-path: inset(50%);
+}

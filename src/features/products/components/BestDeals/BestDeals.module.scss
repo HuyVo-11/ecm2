@@ -1,0 +1,49 @@
+@use '@/styles' as *;
+
+// The lines are shadows, which take no room: the grid draws the outer ones, each cell those at its
+// right and bottom
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    box-shadow: 0 0 0 1px $gray-100;
+
+    // Four cells in a row when each gets 200px, else two
+    @include tablet {
+        grid-template-columns: repeat(
+            auto-fill,
+            minmax(clamp(25%, (800px - 100%) * 999, 50%), 1fr)
+        );
+    }
+
+    @include desktop {
+        grid-template-columns: minmax(0, 328fr) repeat(4, minmax(0, 248fr));
+        grid-auto-rows: minmax(296px, auto);
+    }
+}
+
+.cell {
+    min-width: 0;
+    box-shadow: 1px 1px 0 0 $gray-100;
+
+    &.mainCell {
+        grid-column: 1 / -1;
+
+        @include desktop {
+            grid-row: span 2;
+            grid-column: auto;
+        }
+    }
+}
+
+// About the height of the loaded content
+.loading {
+    min-height: 1440px;
+
+    @include tablet {
+        min-height: 1480px;
+    }
+
+    @include desktop {
+        min-height: 592px;
+    }
+}

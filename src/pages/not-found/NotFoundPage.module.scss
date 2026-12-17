@@ -1,10 +1,10 @@
 @use '@/styles' as *;
 
 .homeLink {
-  color: $secondary-700;
-  text-decoration: underline;
+    color: $secondary-700;
+    text-decoration: underline;
 
-  &:hover {
-    color: $secondary-800;
-  }
+    &:hover {
+        color: $secondary-800;
+    }
 }

@@ -1,0 +1,88 @@
+@use '@/styles' as *;
+
+// Side margins, and below the slide the room for the dots
+.slide {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: $space-32;
+    margin: $space-32 $space-24 $space-64;
+
+    // 56px at the sides in the design: a margin, because padding stops at 50px
+    @include tablet {
+        grid-template-columns: minmax(0, 368px) minmax(0, 368px);
+        gap: $space-24;
+        align-items: center;
+        justify-content: space-between;
+        height: 100%;
+        margin: 0 ($space-48 + $space-8);
+    }
+}
+
+// The block margin keeps long texts off the dots
+.content {
+    @include tablet {
+        margin-block: $space-80;
+    }
+}
+
+.tag {
+    display: flex;
+    gap: $space-8;
+    align-items: center;
+
+    @include text(body-sm, 600);
+
+    color: $secondary-600;
+    text-transform: uppercase;
+
+    &::before {
+        content: '';
+        flex-shrink: 0;
+        width: 24px;
+        border-top: 2px solid $secondary-500;
+    }
+}
+
+.title {
+    margin-top: $space-4;
+
+    @include text(heading-01);
+
+    color: $gray-900;
+
+    @include tablet {
+        @include text(display-04);
+    }
+
+    @include desktop {
+        @include text(display-03);
+    }
+}
+
+.text {
+    margin-block: $space-16 $space-24;
+
+    @include text(body-lg);
+
+    color: $gray-700;
+}
+
+.figure {
+    position: relative;
+}
+
+.image {
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+
+    @include tablet {
+        height: 408px;
+    }
+}
+
+.price {
+    position: absolute;
+    top: 0;
+    right: 0;
+}

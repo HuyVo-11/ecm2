@@ -15,13 +15,15 @@ Mỗi rule ngắn, kiểm tra được, và có số để reviewer trích dẫn
 1.6. Before writing a helper or hook, search `src/utils/` and `src/hooks/` for one that does the job; reuse or extend it instead of writing a second version.
 1.7. `src/utils/` holds pure functions only — no React, no `fetch`, no side effects — one topic per file (`formatPrice.js`, `validation.js`), named exports.
 1.8. Work across two collections (matching, joining, lookups, dedupe, diffing) runs in O(M+N): build a `Map` / `Set` keyed by id once, then look items up in it. A lookup inside a loop over another list — `find` / `filter` / `some` / `includes` / `indexOf` inside `map` / `forEach` / `filter` / `for`, or nested loops — is O(M×N) and allowed only when one side is a small fixed list (a constant, at most ~10 items), with a one-line comment saying so.
+1.9. Every function — component, hook, helper, service, callback — is an arrow function assigned to a `const`: `export const formatPrice = (amount, currency) => { … }`. No `function` keyword in `src/`. An arrow function exists only after its line has run, so declare a helper above the code that calls it while the module loads.
 
 ## 2. Formatting
 
 No formatter is used; match the existing code by hand:
 
-2.1. 2-space indent, single quotes, no semicolons, trailing commas in multi-line literals.
+2.1. 4-space indent (spaces, not tabs) in every file under `src/`: `.js`, `.jsx`, `.scss`, `.json`; single quotes, no semicolons, trailing commas in multi-line literals.
 2.2. Max line length ~100 characters; break long JSX props onto separate lines.
+2.3. A JSX element with more than 2 props (a spread such as `{...rest}` counts as one) is never written on one line, however short: each prop goes on its own line, the closing `>` or `/>` on its own line, and children on the lines between the tags. With 1-2 props it stays on one line when it fits in 2.2.
 
 ## 3. Naming
 
@@ -35,7 +37,7 @@ No formatter is used; match the existing code by hand:
 
 ## 4. React
 
-4.1. Function components and hooks only; no class components.
+4.1. Function components and hooks only; no class components. Every component is an arrow function assigned to a `const` with the component's name, exported on the last line: `const ProductCard = ({ product }) => { … }`, then `export default ProductCard`. No `function ProductCard() { … }` and no anonymous default export.
 4.2. Follow the Rules of Hooks (enforced by `react/rules-of-hooks`).
 4.3. Files that export components export only components (`react/only-export-components`); put shared constants/helpers in separate files.
 4.4. Do not store in state what can be derived from props or other state.

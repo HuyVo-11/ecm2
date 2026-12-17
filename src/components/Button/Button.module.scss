@@ -1,46 +1,78 @@
 @use '@/styles' as *;
 
 .button {
-  display: inline-flex;
-  gap: $space-8;
-  align-items: center;
-  justify-content: center;
-  min-height: 48px;
-  padding-inline: $space-24;
+    display: inline-flex;
+    gap: $space-8;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding-inline: $space-24;
 
-  @include text(heading-05);
+    @include text(heading-05);
 
-  text-align: center;
-  border-radius: $radius-xs;
+    text-align: center;
+    border-radius: $radius-xs;
 
-  &.isPrimary {
-    color: $white;
-    background: $primary-500;
+    &.isPrimary {
+        color: $white;
+        background: $primary-500;
 
-    &:hover {
-      background: $primary-600;
-    }
-  }
-
-  &.isOutlined {
-    color: $primary-500;
-    box-shadow: inset 0 0 0 2px $primary-100;
-
-    &:hover {
-      background: $primary-50;
-    }
-  }
-
-  &.isWarning {
-    color: $gray-900;
-    background: $warning-500;
-
-    &:hover {
-      background: $warning-400;
+        &:hover:not(:disabled) {
+            background: $primary-600;
+        }
     }
 
-    &:focus-visible {
-      outline-color: $white;
+    &.isOutlined {
+        color: $primary-500;
+        box-shadow: inset 0 0 0 2px $primary-100;
+
+        &:hover:not(:disabled) {
+            background: $primary-50;
+        }
     }
-  }
+
+    &.isWarning {
+        color: $gray-900;
+        background: $warning-500;
+
+        &:hover:not(:disabled) {
+            background: $warning-400;
+        }
+    }
+
+    &.isSecondary {
+        color: $white;
+        background: $secondary-500;
+
+        &:hover:not(:disabled) {
+            background: $secondary-600;
+        }
+    }
+
+    &.isLarge {
+        gap: $space-12;
+        min-height: 56px;
+        padding-inline: $space-32;
+
+        @include text(heading-04);
+
+        border-radius: $radius-sm;
+    }
+
+    // The parent sets the width: the text needs less room at its sides
+    &.isFullWidth {
+        width: 100%;
+        padding-inline: $space-12;
+    }
+
+    // The default dark blue ring cannot be seen on a dark background
+    &.isOnDark:focus-visible {
+        outline-color: $white;
+    }
+
+    &:disabled {
+        color: $white;
+        background: $gray-300;
+        cursor: not-allowed;
+    }
 }

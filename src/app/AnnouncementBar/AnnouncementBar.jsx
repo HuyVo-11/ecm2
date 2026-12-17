@@ -11,37 +11,41 @@ import styles from './AnnouncementBar.module.scss'
 const DISCOUNT_RATE = 0.59
 
 // Once closed it stays hidden until the page is reloaded: the layout is never unmounted.
-export default function AnnouncementBar() {
-  const { t, i18n } = useTranslation()
-  const [isClosed, setIsClosed] = useState(false)
+const AnnouncementBar = () => {
+    const { t, i18n } = useTranslation()
+    const [isClosed, setIsClosed] = useState(false)
 
-  if (isClosed) return null
+    if (isClosed) return null
 
-  return (
-    <aside className={styles.bar} aria-label={t('announcement.label')}>
-      <div className={styles.content}>
-        <p className={styles.event}>
-          <span className={styles.eventTag}>{t('announcement.black')}</span>{' '}
-          {t('announcement.friday')}
-        </p>
-        <p className={styles.offer}>
-          <span className={styles.upTo}>{t('announcement.upTo')}</span>{' '}
-          <span className={styles.percent}>{formatPercent(DISCOUNT_RATE, i18n.language)}</span>{' '}
-          <span className={styles.off}>{t('announcement.off')}</span>
-        </p>
-        <Button to="/products" variant="warning">
-          {t('common.shopNow')}
-          <ArrowRightIcon size={20} aria-hidden="true" />
-        </Button>
-      </div>
-      <button
-        type="button"
-        className={styles.close}
-        aria-label={t('announcement.close')}
-        onClick={() => setIsClosed(true)}
-      >
-        <XIcon size={16} aria-hidden="true" />
-      </button>
-    </aside>
-  )
+    return (
+        <aside className={styles.bar} aria-label={t('announcement.label')}>
+            <div className={styles.content}>
+                <p className={styles.event}>
+                    <span className={styles.eventTag}>{t('announcement.black')}</span>{' '}
+                    {t('announcement.friday')}
+                </p>
+                <p className={styles.offer}>
+                    <span className={styles.upTo}>{t('announcement.upTo')}</span>{' '}
+                    <span className={styles.percent}>
+                        {formatPercent(DISCOUNT_RATE, i18n.language)}
+                    </span>{' '}
+                    <span className={styles.off}>{t('announcement.off')}</span>
+                </p>
+                <Button to="/products" variant="warning">
+                    {t('common.shopNow')}
+                    <ArrowRightIcon size={20} aria-hidden="true" />
+                </Button>
+            </div>
+            <button
+                type="button"
+                className={styles.close}
+                aria-label={t('announcement.close')}
+                onClick={() => setIsClosed(true)}
+            >
+                <XIcon size={16} aria-hidden="true" />
+            </button>
+        </aside>
+    )
 }
+
+export default AnnouncementBar
