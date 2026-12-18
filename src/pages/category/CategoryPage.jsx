@@ -1,11 +1,14 @@
 import { useTranslation } from 'react-i18next'
+import { useParams } from 'react-router'
 
-import PageContent from '@/components/PageContent/PageContent'
+import { ShopHeading } from '@/features/shop'
 
 const CategoryPage = () => {
     const { t } = useTranslation()
+    const { slug } = useParams()
+    const name = t([`catalog.categories.${slug}`, 'catalog.fallback.category'])
 
-    return <PageContent title={t('category.title')} />
+    return <ShopHeading title={name} step={name} />
 }
 
 export default CategoryPage

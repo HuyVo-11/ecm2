@@ -6,10 +6,12 @@ const VARIANT_CLASSES = {
     overlay: styles.isOverlay,
     soft: styles.isSoft,
     accent: styles.isAccent,
+    outlined: styles.isOutlined,
 }
 
 // Button with only an icon, named by `label`; a link when `to` is given. Variants: "overlay", white
-// and round, on top of a picture; "soft", a light square; "accent", round in the main color.
+// and round, on top of a picture; "soft", a light square; "accent", round in the main color;
+// "outlined", smaller and round with only a border.
 const IconButton = ({
     label,
     variant = 'overlay',

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useLayoutEffect, useRef, useState } from 'react'
 
 import { SCROLL_END_DELAY_MS } from '@/constants'
 
@@ -21,6 +21,9 @@ export const useCarousel = () => {
 
     const measure = useCallback(() => {
         const track = trackRef.current
+        // A timer or observer can still call it while the carousel leaves the page
+        if (!track) return
+
         const step = getStep(track)
         const lastIndex = Math.round((track.scrollWidth - track.clientWidth) / step)
         const index = Math.min(Math.round(track.scrollLeft / step), lastIndex)
@@ -30,7 +33,8 @@ export const useCarousel = () => {
         )
     }, [])
 
-    useEffect(() => {
+    // Layout effect: the observer stops before the next page is painted
+    useLayoutEffect(() => {
         const observer = new ResizeObserver(measure)
         observer.observe(trackRef.current)
 

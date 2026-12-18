@@ -32,6 +32,16 @@
         background: $white;
         border-radius: $radius-sm;
     }
+
+    &.isHighlighted {
+        padding: $space-6 $space-12;
+
+        @include text(body-lg, 600);
+
+        color: $gray-900;
+        background: $warning-300;
+        border-radius: $radius-sm;
+    }
 }
 
 .oldPrice {

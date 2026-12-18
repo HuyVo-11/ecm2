@@ -33,9 +33,42 @@
             "newArrival": "Hàng mới về"
         }
     },
-    "category": { "title": "Danh mục" },
+    "shop": {
+        "title": "Cửa hàng",
+        "searchResults": "Kết quả tìm kiếm",
+        "unknownCategory": "Danh mục này không tồn tại",
+        "searchLabel": "Tìm trong cửa hàng",
+        "searchPlaceholder": "Tìm kiếm mọi thứ...",
+        "filters": "Bộ lọc",
+        "filtersWithTotal": "Bộ lọc ({{total}})",
+        "categoryTitle": "Danh mục",
+        "allCategories": "Thiết bị điện tử",
+        "price": {
+            "title": "Khoảng giá",
+            "min": "Giá từ",
+            "max": "Giá đến",
+            "all": "Tất cả mức giá",
+            "under": "Dưới {{max}}",
+            "range": "{{min}} đến {{max}}"
+        },
+        "brandsTitle": "Thương hiệu phổ biến",
+        "tagsTitle": "Thẻ phổ biến",
+        "sortBy": "Sắp xếp theo:",
+        "sorts": {
+            "popular": "Phổ biến nhất",
+            "topRated": "Đánh giá cao",
+            "priceAsc": "Giá thấp đến cao",
+            "priceDesc": "Giá cao đến thấp"
+        },
+        "activeFilters": "Đang lọc:",
+        "words": "“{{words}}”",
+        "removeFilter": "Bỏ bộ lọc: {{name}}",
+        "removeAll": "Bỏ tất cả bộ lọc",
+        "results_one": "<number>{{total}}</number> kết quả.",
+        "results_other": "<number>{{total}}</number> kết quả.",
+        "empty": "Không tìm thấy sản phẩm nào"
+    },
     "productDetail": { "title": "Chi tiết sản phẩm" },
-    "search": { "title": "Tìm kiếm" },
     "cart": {
         "title": "Giỏ hàng",
         "add": "Thêm vào giỏ",
@@ -145,6 +178,13 @@
         }
     },
     "rating": { "label": "{{value}} trên {{total}} sao, số đánh giá: {{reviews}}" },
+    "breadcrumb": { "label": "Đường dẫn" },
+    "pagination": {
+        "label": "Trang",
+        "previous": "Trang trước",
+        "next": "Trang sau",
+        "page": "Trang {{page}}"
+    },
     "carousel": {
         "previous": "Trước",
         "next": "Tiếp theo",
@@ -188,6 +228,13 @@
             "title": "Xiaomi True Wireless Earbuds",
             "text": "Thoát khỏi ồn ào, đắm mình trong âm thanh của tai nghe Xiaomi.",
             "onlyFor": "Chỉ với:"
+        },
+        "watch": {
+            "title": "Watch",
+            "series": "Series 7",
+            "text": "Nhiều tính năng. Giá nhẹ nhàng.",
+            "viewDetails": "Xem chi tiết",
+            "viewDetailsOf": "Xem chi tiết: {{name}}"
         },
         "electronics": {
             "label": "Máy tính & phụ kiện",

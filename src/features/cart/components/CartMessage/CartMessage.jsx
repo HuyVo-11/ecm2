@@ -2,7 +2,7 @@ import { CheckCircleIcon } from '@phosphor-icons/react/CheckCircle'
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
-import { CART_MESSAGE_DURATION_MS } from '@/constants'
+import { CART_MESSAGE_DURATION_MS } from '../../constants'
 
 import styles from './CartMessage.module.scss'
 

@@ -1,0 +1,56 @@
+@use '@/styles' as *;
+
+.pagination {
+    display: flex;
+    gap: $space-12;
+    align-items: center;
+    justify-content: center;
+
+    @include tablet {
+        gap: $space-20;
+    }
+}
+
+.pages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-8;
+}
+
+.isHiddenOnMobile {
+    display: none;
+
+    @include tablet {
+        display: block;
+    }
+}
+
+.page {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+
+    @include text(body-sm, 500);
+
+    color: $gray-900;
+    border-radius: $radius-full;
+    box-shadow: inset 0 0 0 1px $gray-100;
+
+    @include tablet {
+        width: 40px;
+        height: 40px;
+    }
+
+    &:hover {
+        box-shadow: inset 0 0 0 1px $primary-500;
+    }
+
+    &[aria-current='page'] {
+        @include text(body-sm, 600);
+
+        color: $white;
+        background: $primary-500;
+        box-shadow: none;
+    }
+}

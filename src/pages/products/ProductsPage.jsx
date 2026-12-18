@@ -1,11 +1,11 @@
 import { useTranslation } from 'react-i18next'
 
-import PageContent from '@/components/PageContent/PageContent'
+import { ShopHeading } from '@/features/shop'
 
 const ProductsPage = () => {
     const { t } = useTranslation()
 
-    return <PageContent title={t('products.title')} />
+    return <ShopHeading title={t('products.title')} />
 }
 
 export default ProductsPage

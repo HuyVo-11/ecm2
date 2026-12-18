@@ -5,11 +5,11 @@ import AsyncContent from '@/components/AsyncContent/AsyncContent'
 import SectionHeader from '@/components/SectionHeader/SectionHeader'
 import { getPanelId, getTabId } from '@/components/Tabs/tabIds'
 import Tabs from '@/components/Tabs/Tabs'
-import { ALL_PRODUCT_TYPES } from '@/constants'
 import { useAsyncData } from '@/hooks/useAsyncData'
 
+import { ALL_PRODUCT_TYPES } from '../../constants'
 import { filterByType } from '../../productTypes'
-import StoreProductCard from '../StoreProductCard'
+import ProductGrid from '../ProductGrid/ProductGrid'
 
 import styles from './ProductSection.module.scss'
 
@@ -66,18 +66,7 @@ const ProductSection = ({
                         onRetry={reload}
                         loadingClassName={styles.loading}
                     >
-                        {() => (
-                            <ul className={styles.grid}>
-                                {products.map((product) => (
-                                    <li key={product.id} className={styles.item}>
-                                        <StoreProductCard
-                                            product={product}
-                                            currency={data.currency}
-                                        />
-                                    </li>
-                                ))}
-                            </ul>
-                        )}
+                        {() => <ProductGrid products={products} currency={data.currency} />}
                     </AsyncContent>
                 </div>
             </div>

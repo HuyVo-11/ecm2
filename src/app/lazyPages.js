@@ -1,5 +1,6 @@
 import { lazy } from 'react'
 
+export const ShopPage = lazy(() => import('@/pages/shop/ShopPage'))
 export const ProductsPage = lazy(() => import('@/pages/products/ProductsPage'))
 export const CategoryPage = lazy(() => import('@/pages/category/CategoryPage'))
 export const ProductDetailPage = lazy(() => import('@/pages/product-detail/ProductDetailPage'))

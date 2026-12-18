@@ -46,11 +46,12 @@ src/
 │   └── <feature>/
 │       ├── components/
 │       ├── hooks/
+│       ├── constants/      # index.js: constants only this feature uses (coding-style.md 3.4)
 │       ├── api.js          # calls services/ for this feature
 │       └── index.js        # public exports of the feature
 ├── components/     # shared, business-agnostic UI (Button, Carousel, Banner, Rating, PriceTag, SectionHeader, ProductCard…)
 ├── hooks/          # shared hooks
-├── constants/      # index.js: all constant values (coding-style.md 3.4)
+├── constants/      # index.js: shared constants (coding-style.md 3.4)
 ├── services/       # fetch wrapper, API modules, mock data
 │   ├── http.js
 │   └── mock/
@@ -65,7 +66,7 @@ Admin (later) gets its own pages under `pages/admin/` and features under `featur
 
 ## Layering rules
 
-1. Dependency direction: `pages` → `features` → `components` / `hooks` / `services` / `utils`. Never the other way. Every layer may import `constants/`, which itself imports only `utils/paths.js`; `paths.js` imports no constants, so there is no cycle.
+1. Dependency direction: `pages` → `features` → `components` / `hooks` / `services` / `utils`. Never the other way. Every layer may import `src/constants/`, which itself imports only `utils/paths.js`; `paths.js` imports no constants, so there is no cycle. A feature's `constants/` is imported only by files of that feature (others go through its `index.js`) and itself imports only `src/constants/` and `utils/`.
 2. Components and pages do not call `fetch` or import mock data directly; they go through a feature `api.js` or `services/`.
 3. `components/` (shared) must not import from `features/`, `pages/` or `services/`; they get data through props.
 4. A feature must not import another feature's internals — only what it exports from its `index.js`.

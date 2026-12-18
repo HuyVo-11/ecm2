@@ -33,9 +33,42 @@
             "newArrival": "New arrival"
         }
     },
-    "category": { "title": "Category" },
+    "shop": {
+        "title": "Shop",
+        "searchResults": "Search results",
+        "unknownCategory": "This category does not exist",
+        "searchLabel": "Search in the shop",
+        "searchPlaceholder": "Search for anything...",
+        "filters": "Filters",
+        "filtersWithTotal": "Filters ({{total}})",
+        "categoryTitle": "Category",
+        "allCategories": "Electronics Devices",
+        "price": {
+            "title": "Price range",
+            "min": "Min price",
+            "max": "Max price",
+            "all": "All prices",
+            "under": "Under {{max}}",
+            "range": "{{min}} to {{max}}"
+        },
+        "brandsTitle": "Popular brands",
+        "tagsTitle": "Popular tag",
+        "sortBy": "Sort by:",
+        "sorts": {
+            "popular": "Most popular",
+            "topRated": "Top rated",
+            "priceAsc": "Price: low to high",
+            "priceDesc": "Price: high to low"
+        },
+        "activeFilters": "Active filters:",
+        "words": "“{{words}}”",
+        "removeFilter": "Remove the filter: {{name}}",
+        "removeAll": "Remove all filters",
+        "results_one": "<number>{{total}}</number> Result found.",
+        "results_other": "<number>{{total}}</number> Results found.",
+        "empty": "No products found"
+    },
     "productDetail": { "title": "Product details" },
-    "search": { "title": "Search" },
     "cart": {
         "title": "Cart",
         "add": "Add to cart",
@@ -145,6 +178,13 @@
         }
     },
     "rating": { "label": "{{value}} out of {{total}} stars, number of reviews: {{reviews}}" },
+    "breadcrumb": { "label": "Breadcrumb" },
+    "pagination": {
+        "label": "Pages",
+        "previous": "Previous page",
+        "next": "Next page",
+        "page": "Page {{page}}"
+    },
     "carousel": {
         "previous": "Previous",
         "next": "Next",
@@ -188,6 +228,13 @@
             "title": "Xiaomi True Wireless Earbuds",
             "text": "Escape the noise, It's time to hear the magic with Xiaomi Earbuds.",
             "onlyFor": "Only for:"
+        },
+        "watch": {
+            "title": "Watch",
+            "series": "Series 7",
+            "text": "Heavy on Features. Light on Price.",
+            "viewDetails": "View details",
+            "viewDetailsOf": "View details: {{name}}"
         },
         "electronics": {
             "label": "Computer & accessories",

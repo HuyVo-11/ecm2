@@ -1,4 +1,4 @@
-import { ALL_PRODUCT_TYPES } from '@/constants'
+import { ALL_PRODUCT_TYPES } from './constants'
 
 export const filterByType = (products, type) => {
     return type === ALL_PRODUCT_TYPES

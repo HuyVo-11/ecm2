@@ -1,8 +1,8 @@
 import { useTranslation } from 'react-i18next'
 
-import { COMPUTER_ACCESSORY_TYPES } from '@/constants'
 import { getCategoryPath } from '@/utils/paths'
 
+import { COMPUTER_ACCESSORY_TYPES } from '../constants'
 import { fetchComputerAccessories } from '../api'
 import ProductSection from './ProductSection/ProductSection'
 

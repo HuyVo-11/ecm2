@@ -1,4 +1,4 @@
-import { DAY_IN_SECONDS, HOUR_IN_SECONDS, MINUTE_IN_SECONDS } from '@/constants'
+import { DAY_IN_SECONDS, HOUR_IN_SECONDS, MINUTE_IN_SECONDS } from './constants'
 
 // 90061 → { days: 1, hours: 1, minutes: 1, seconds: 1 }
 export const getTimeParts = (totalSeconds) => {

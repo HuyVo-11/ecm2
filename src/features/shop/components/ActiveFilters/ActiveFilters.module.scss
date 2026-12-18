@@ -1,0 +1,84 @@
+@use '@/styles' as *;
+
+// The crosses take 24px: rows of 24px with 10px around them are as high as the 20px and 12px of the
+// design
+.bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-8 $space-16;
+    align-items: center;
+    min-height: 44px;
+    padding: $space-10 $space-16;
+    background: $gray-50;
+    border-radius: $radius-md;
+
+    @include tablet {
+        padding: $space-10 $space-24;
+    }
+}
+
+.active {
+    display: flex;
+    flex: 1 1 0;
+    flex-wrap: wrap;
+    gap: $space-4 $space-16;
+    align-items: center;
+    min-width: min(100%, 240px);
+}
+
+.title {
+    @include text(body-sm);
+
+    color: $gray-600;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-4 $space-16;
+    min-width: 0;
+}
+
+.filter {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+}
+
+.name {
+    min-width: 0;
+
+    @include text(body-sm);
+
+    color: $gray-900;
+    overflow-wrap: anywhere;
+}
+
+.remove {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    color: $gray-400;
+
+    &:hover {
+        color: $gray-900;
+    }
+}
+
+.total {
+    @include outdated('.isUpdating');
+
+    margin-inline-start: auto;
+
+    @include text(body-sm);
+
+    color: $gray-600;
+}
+
+.number {
+    @include text(body-sm, 600);
+
+    color: $gray-900;
+}

@@ -30,11 +30,17 @@ No formatter is used; match the existing code by hand:
 3.1. Components: `PascalCase`, one component per file, file named after it (`ProductCard.jsx`).
 3.2. Hooks: `useCamelCase`, in `useXxx.js`.
 3.3. Functions and variables: `camelCase`. Booleans start with `is` / `has` / `can` / `should`.
-3.4. Constants: `UPPER_SNAKE_CASE` for module-level constant values. They live in `src/constants/index.js`, grouped by topic, and are imported from `@/constants`; a component, hook or helper file does not declare its own. Names say what the value is without the file around it, with the unit when there is one (`LANGUAGE_STORAGE_KEY`, `MESSAGE_DURATION_MS`; not `STORAGE_KEY`, `TYPES`). Exceptions, which stay next to the code that uses them:
+3.4. Constants: `UPPER_SNAKE_CASE` for module-level constant values. They live in a `constants/index.js`, grouped by topic; a component, hook or helper file does not declare its own. Where a constant goes depends on where it is used:
+   - used by only one feature → `src/features/<feature>/constants/index.js`, imported by that feature's files with a relative path. Code outside the feature gets it only through the feature's `index.js` (5.3);
+   - used by more than one feature, or by `app/`, `components/`, `hooks/`, `services/`, `utils/` or `i18n/` → `src/constants/index.js`, imported from `@/constants`;
+   - when a second feature or a shared layer needs a feature constant, move it to `src/constants/index.js`.
+
+   Names say what the value is without the file around it, with the unit when there is one (`LANGUAGE_STORAGE_KEY`, `MESSAGE_DURATION_MS`; not `STORAGE_KEY`, `TYPES`). Exceptions, which stay next to the code that uses them:
    - maps of CSS Module classes (`VARIANT_CLASSES`);
    - lists that hold components, icons or images (`HEADER_LINKS`, `LOGOS`);
    - initial state objects (`LOADING`);
-   - mock data, in `services/mock/`.
+   - mock data, in `services/mock/`;
+   - maps of functions (`SORT_COMPARERS`).
 3.5. Event handlers: `handleXxx` inside the component, `onXxx` for props.
 3.6. CSS Module classes: `camelCase` (`styles.productTitle`); state modifiers as separate classes (`styles.isActive`).
 3.7. Folders: `kebab-case` for features and pages (`features/flash-sale/`), `PascalCase` for a component folder that holds a component with its styles.
@@ -43,7 +49,7 @@ No formatter is used; match the existing code by hand:
 
 4.1. Function components and hooks only; no class components. Every component is an arrow function assigned to a `const` with the component's name, exported on the last line: `const ProductCard = ({ product }) => { … }`, then `export default ProductCard`. No `function ProductCard() { … }` and no anonymous default export.
 4.2. Follow the Rules of Hooks (enforced by `react/rules-of-hooks`).
-4.3. Files that export components export only components (`react/only-export-components`); put constants in `src/constants/` (3.4) and shared helpers in separate files.
+4.3. Files that export components export only components (`react/only-export-components`); put constants in a `constants/` folder (3.4) and shared helpers in separate files.
 4.4. Do not store in state what can be derived from props or other state.
 4.5. `useEffect` only to sync with something outside React (network, DOM, subscriptions) — not to transform data. Dependency arrays must be complete; effects with subscriptions/timers must clean up.
 4.6. Lists use stable, unique `key`s (e.g. product `id`) — never the array index when items can be reordered, added or removed.

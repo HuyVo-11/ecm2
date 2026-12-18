@@ -9,6 +9,7 @@ const VARIANT_CLASSES = {
     large: styles.isLarge,
     total: styles.isTotal,
     boxed: styles.isBoxed,
+    highlighted: styles.isHighlighted,
 }
 
 // A price, with the old price struck through before it when there is one. `hasCurrencyCode` adds

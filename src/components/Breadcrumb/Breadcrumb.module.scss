@@ -1,0 +1,47 @@
+@use '@/styles' as *;
+
+.breadcrumb {
+    background: $gray-50;
+}
+
+.steps {
+    @include container;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-8;
+    align-items: center;
+    min-height: 72px;
+    padding-block: $space-12;
+}
+
+.step {
+    display: flex;
+    gap: $space-8;
+    align-items: center;
+
+    @include text(body-sm);
+
+    color: $gray-600;
+}
+
+.link {
+    display: flex;
+    gap: $space-8;
+    align-items: center;
+
+    &:hover {
+        color: $secondary-500;
+    }
+}
+
+.arrow {
+    flex-shrink: 0;
+    color: $gray-500;
+}
+
+.current {
+    @include text(body-sm, 500);
+
+    color: $secondary-500;
+}

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 
-import { SECOND_IN_MS } from '@/constants'
+import { SECOND_IN_MS } from '../constants'
 
 const getSecondsLeft = (endsAt) => Math.max(0, Math.ceil((endsAt - Date.now()) / SECOND_IN_MS))
 

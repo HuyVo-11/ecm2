@@ -1,0 +1,71 @@
+@use '@/styles' as *;
+
+.option {
+    display: flex;
+    gap: $space-8;
+    align-items: flex-start;
+    cursor: pointer;
+}
+
+.control {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.input {
+    display: grid;
+    place-items: center;
+    width: 20px;
+    height: 20px;
+    background: $white;
+    box-shadow: inset 0 0 0 1px $gray-200;
+    appearance: none;
+    cursor: pointer;
+
+    &.isRadio {
+        border-radius: $radius-full;
+    }
+
+    &.isCheckbox {
+        border-radius: $radius-xs;
+    }
+
+    .option:hover & {
+        box-shadow: inset 0 0 0 2px $primary-500;
+    }
+
+    &:checked {
+        background: $primary-500;
+        box-shadow: none;
+    }
+
+    &.isRadio:checked::before {
+        content: '';
+        width: 8px;
+        height: 8px;
+        background: $white;
+        border-radius: $radius-full;
+    }
+}
+
+.check {
+    position: absolute;
+    top: $space-4;
+    left: $space-4;
+    color: $white;
+    pointer-events: none;
+}
+
+.label {
+    min-width: 0;
+
+    @include text(body-sm);
+
+    color: $gray-700;
+
+    &.isChecked {
+        @include text(body-sm, 500);
+
+        color: $gray-900;
+    }
+}

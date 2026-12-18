@@ -5,13 +5,16 @@ import { CurrencyProvider } from '@/features/currency'
 import { WishlistProvider } from '@/features/wishlist'
 
 import { router } from './router'
+import { RouterContext } from './RouterContext'
 
 const App = () => {
     return (
         <CurrencyProvider>
             <CartProvider>
                 <WishlistProvider>
-                    <RouterProvider router={router} />
+                    <RouterContext value={router}>
+                        <RouterProvider router={router} />
+                    </RouterContext>
                 </WishlistProvider>
             </CartProvider>
         </CurrencyProvider>

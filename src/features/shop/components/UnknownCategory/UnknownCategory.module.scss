@@ -1,0 +1,19 @@
+@use '@/styles' as *;
+
+.unknown {
+    @include container;
+
+    display: flex;
+    flex-direction: column;
+    gap: $space-24;
+    align-items: flex-start;
+    margin-block: $space-40 $space-64 + $space-8;
+}
+
+.title {
+    max-width: 100%;
+
+    @include text(heading-03);
+
+    color: $gray-900;
+}

@@ -1,0 +1,31 @@
+@use '@/styles' as *;
+
+// A line above each block but the first; in two columns the first two have none
+.block {
+    min-width: 0;
+
+    &:not(:first-child) {
+        padding-top: $space-24;
+        border-top: 1px solid $gray-100;
+    }
+
+    &:nth-child(2) {
+        @include tablet {
+            padding-top: 0;
+            border-top: 0;
+        }
+
+        @include desktop {
+            padding-top: $space-24;
+            border-top: 1px solid $gray-100;
+        }
+    }
+}
+
+.title {
+    margin-bottom: $space-16;
+
+    @include text(label-02);
+
+    color: $gray-900;
+}

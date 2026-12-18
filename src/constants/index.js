@@ -13,25 +13,19 @@ export const BADGE_TONES = {
 export const STARS = [1, 2, 3, 4, 5]
 export const STAR_SIZES = { small: 16, large: 20 }
 
-export const SHOP_NOW_ICON_SIZES = { medium: 20, large: 24 }
-
 // Time
-
-export const SECOND_IN_MS = 1000
-
-export const MINUTE_IN_SECONDS = 60
-export const HOUR_IN_SECONDS = 60 * MINUTE_IN_SECONDS
-export const DAY_IN_SECONDS = 24 * HOUR_IN_SECONDS
-
-// How long the message stays
-export const CART_MESSAGE_DURATION_MS = 4000
-
-// How long the mouse must rest on a category before it closes the open panel. Crossing a category
-// on the way to the panel takes less.
-export const CATEGORY_PANEL_SWITCH_DELAY_MS = 250
 
 // How long after the last scroll event a movement counts as finished
 export const SCROLL_END_DELAY_MS = 100
+
+// How long a page that still loads is kept at the position the shopper returns to
+export const SCROLL_RESTORE_TIMEOUT_MS = 5000
+
+// The shopper takes over: the page is no longer kept at that position
+export const SCROLL_TAKEOVER_EVENTS = ['wheel', 'touchstart', 'pointerdown', 'keydown']
+
+// With more pages than this, small screens show only some of the numbers
+export const MAX_PAGES_ON_MOBILE = 5
 
 // Language and currency
 
@@ -40,19 +34,9 @@ export const DEFAULT_LANGUAGE = 'vi'
 export const LANGUAGE_STORAGE_KEY = 'language'
 
 export const CURRENCIES = ['VND', 'USD']
-export const DEFAULT_CURRENCY = 'VND'
-export const CURRENCY_STORAGE_KEY = 'currency'
 
 // The design shows prices the US way ("$1,500") in both languages.
 export const PRICE_LOCALE = 'en-US'
-
-// Products
-
-// Tab that shows the products of every type
-export const ALL_PRODUCT_TYPES = 'all'
-
-export const COMPUTER_ACCESSORY_TYPES = ['keyboardMouse', 'headphone', 'webcam', 'printer']
-export const FEATURED_PRODUCT_TYPES = ['smartphone', 'laptop', 'headphone', 'tv']
 
 // Header and footer
 

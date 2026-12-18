@@ -1,0 +1,28 @@
+@use '@/styles' as *;
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: $gutter-mobile;
+
+    // Three or four in a row, by the room they get
+    @include tablet {
+        grid-template-columns: repeat(
+            auto-fill,
+            minmax(max(200px, (100% - 3 * #{$space-16}) / 4), 1fr)
+        );
+        gap: $space-16;
+    }
+
+    @include desktop {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+.item {
+    min-width: 0;
+
+    @include desktop {
+        min-height: 320px;
+    }
+}

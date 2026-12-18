@@ -2,14 +2,15 @@ import { ArrowRightIcon } from '@phosphor-icons/react/ArrowRight'
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router'
 
+import TagList from '@/components/TagList/TagList'
 import { POPULAR_TAGS, QUICK_LINKS, TOP_CATEGORY_LINKS } from '@/constants'
+import { getSearchPath } from '@/utils/paths'
 
 import { APP_STORES } from './appStores'
 import AppStoreLink from './AppStoreLink/AppStoreLink'
 import FooterColumn from './FooterColumn/FooterColumn'
 import FooterCompany from './FooterCompany/FooterCompany'
 import FooterLinkList from './FooterLinkList/FooterLinkList'
-import TagList from './TagList/TagList'
 
 import styles from './Footer.module.scss'
 
@@ -52,7 +53,12 @@ const Footer = () => {
                     </ul>
                 </FooterColumn>
                 <FooterColumn title={t('footer.popularTagsTitle')} isWide>
-                    <TagList tags={POPULAR_TAGS} />
+                    {/* Each tag leads to its search results */}
+                    <TagList
+                        tags={POPULAR_TAGS}
+                        getPath={getSearchPath}
+                        isOnDark
+                    />
                 </FooterColumn>
             </div>
             <div className={styles.bottom}>

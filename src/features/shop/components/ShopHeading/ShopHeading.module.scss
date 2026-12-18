@@ -1,0 +1,10 @@
+@use '@/styles' as *;
+
+.heading {
+    position: relative;
+}
+
+// The design has no page title
+.hiddenTitle {
+    @include visually-hidden;
+}

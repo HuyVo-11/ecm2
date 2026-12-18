@@ -16,6 +16,7 @@ import {
     ProductDetailPage,
     ProductsPage,
     SearchPage,
+    ShopPage,
     SupportPage,
     TrackOrderPage,
     WishlistPage,
@@ -37,10 +38,17 @@ export const router = createBrowserRouter([
                 errorElement: <PageError />,
                 children: [
                     { path: '/', element: <HomePage /> },
-                    { path: '/products', element: <ProductsPage /> },
-                    { path: '/categories/:slug', element: <CategoryPage /> },
+                    {
+                        // Three addresses of one page, see `AppLayout`
+                        element: <ShopPage />,
+                        handle: { isPage: true },
+                        children: [
+                            { path: '/products', element: <ProductsPage /> },
+                            { path: '/categories/:slug', element: <CategoryPage /> },
+                            { path: '/search', element: <SearchPage /> },
+                        ],
+                    },
                     { path: '/products/:id', element: <ProductDetailPage /> },
-                    { path: '/search', element: <SearchPage /> },
                     { path: '/cart', element: <CartPage /> },
                     { path: '/checkout', element: <CheckoutPage /> },
                     { path: '/account', element: <AccountPage /> },

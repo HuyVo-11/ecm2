@@ -1,0 +1,62 @@
+@use '@/styles' as *;
+
+.form {
+    position: relative;
+}
+
+.input {
+    width: 100%;
+
+    @include text(body-sm);
+
+    color: $gray-900;
+    text-overflow: ellipsis;
+    background: $white;
+    border-radius: $radius-xs;
+
+    .isFilled & {
+        height: 48px;
+        padding: $space-14 $space-48 $space-14 $space-20;
+    }
+
+    .isOutlined & {
+        height: 44px;
+        padding: $space-12 $space-48 $space-12 $space-16;
+        border: 1px solid $gray-100;
+    }
+
+    &::placeholder {
+        color: $gray-500;
+    }
+
+    .isFilled &:hover {
+        background: $gray-50;
+    }
+
+    .isOutlined &:hover {
+        border-color: $gray-300;
+    }
+
+    .isFilled &:focus-visible {
+        outline-color: $white;
+    }
+}
+
+.submit {
+    position: absolute;
+    color: $gray-900;
+
+    .isFilled & {
+        top: $space-14;
+        right: $space-20;
+    }
+
+    .isOutlined & {
+        top: $space-12;
+        right: $space-16;
+    }
+
+    &:hover {
+        color: $primary-500;
+    }
+}

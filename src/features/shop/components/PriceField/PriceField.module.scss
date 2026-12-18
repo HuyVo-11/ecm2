@@ -1,0 +1,23 @@
+@use '@/styles' as *;
+
+.field {
+    width: 100%;
+    height: 40px;
+    padding-inline: $space-12;
+    border: 1px solid $gray-100;
+
+    @include text(body-md);
+
+    color: $gray-900;
+    text-overflow: ellipsis;
+    background: $white;
+    border-radius: $radius-sm;
+
+    &::placeholder {
+        color: $gray-500;
+    }
+
+    &:hover {
+        border-color: $gray-300;
+    }
+}

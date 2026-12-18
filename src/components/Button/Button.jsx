@@ -5,11 +5,13 @@ import styles from './Button.module.scss'
 const VARIANT_CLASSES = {
     primary: styles.isPrimary,
     outlined: styles.isOutlined,
+    outlinedStrong: styles.isOutlinedStrong,
     warning: styles.isWarning,
     secondary: styles.isSecondary,
 }
 
-// A link when `to` is given, a button otherwise. `isFullWidth` fills the parent.
+// A link when `to` is given, a button otherwise. "outlinedStrong" is "outlined" with a border in the
+// main color. `isFullWidth` fills the parent.
 // Backgrounds, for the focus ring around the button: "primary" and "outlined" have a dark blue ring,
 // for white and light backgrounds; with `isOnDark` the ring is white, for dark ones (gray-900,
 // secondary-700 and darker). "warning" and "secondary" are for dark backgrounds only and always have

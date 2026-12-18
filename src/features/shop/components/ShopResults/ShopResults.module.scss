@@ -1,0 +1,31 @@
+@use '@/styles' as *;
+
+.results {
+    display: flex;
+    flex-direction: column;
+    gap: $space-24;
+    scroll-margin-top: $space-16;
+}
+
+.page {
+    display: flex;
+    flex-direction: column;
+    gap: $space-40;
+}
+
+.content {
+    @include outdated('.isUpdating');
+}
+
+// About the height of a full page of products
+.loading {
+    min-height: 2960px;
+
+    @include tablet {
+        min-height: 2480px;
+    }
+
+    @include desktop {
+        min-height: 2000px;
+    }
+}

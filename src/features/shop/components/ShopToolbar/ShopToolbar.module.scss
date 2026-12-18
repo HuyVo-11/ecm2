@@ -1,0 +1,47 @@
+@use '@/styles' as *;
+
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-12;
+    align-items: center;
+    justify-content: space-between;
+
+    @include tablet {
+        flex-wrap: nowrap;
+    }
+
+    @include desktop {
+        grid-row: 1;
+        grid-column: 2;
+    }
+}
+
+.search {
+    width: 100%;
+
+    @include tablet {
+        max-width: 424px;
+    }
+}
+
+// On the narrowest screens it gets a row of its own
+.filterButton {
+    flex: 1 0 auto;
+
+    @include tablet {
+        flex-grow: 0;
+    }
+
+    @include desktop {
+        display: none;
+    }
+}
+
+.sort {
+    flex: 1 0 auto;
+
+    @include tablet {
+        flex-grow: 0;
+    }
+}

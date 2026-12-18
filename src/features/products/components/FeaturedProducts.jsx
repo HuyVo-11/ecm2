@@ -1,7 +1,6 @@
 import { useTranslation } from 'react-i18next'
 
-import { FEATURED_PRODUCT_TYPES } from '@/constants'
-
+import { FEATURED_PRODUCT_TYPES } from '../constants'
 import { fetchFeaturedProducts } from '../api'
 import ProductSection from './ProductSection/ProductSection'
 

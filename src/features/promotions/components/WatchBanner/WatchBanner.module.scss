@@ -1,0 +1,81 @@
+@use '@/styles' as *;
+
+$border-width: 4px;
+
+// The 32px of the design include the border
+.banner {
+    display: flex;
+    flex-direction: column;
+    gap: $space-24;
+    align-items: center;
+    max-width: 312px;
+    margin-inline: auto;
+    padding: $space-32 - $space-4;
+    border: $border-width solid $primary-100;
+    text-align: center;
+    background: $white;
+    border-radius: $radius-md;
+}
+
+.image {
+    width: 180px;
+    height: 164px;
+    object-fit: contain;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: $space-12;
+    align-items: center;
+}
+
+.title {
+    display: flex;
+    gap: $space-4;
+    align-items: center;
+    justify-content: center;
+
+    @include text(heading-02);
+
+    color: $gray-900;
+    text-transform: uppercase;
+}
+
+// label-03 has only the weight 500; this is its size in 600
+.series {
+    @include text(body-sm, 600);
+
+    color: $danger-500;
+    text-transform: uppercase;
+}
+
+.text {
+    @include text(heading-03);
+
+    color: $gray-900;
+}
+
+.price {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-8;
+    align-items: center;
+    justify-content: center;
+
+    @include text(body-sm);
+
+    color: $gray-700;
+}
+
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: $space-12;
+    width: 100%;
+}
+
+// About the height of the loaded content
+.loading {
+    min-height: 560px;
+}

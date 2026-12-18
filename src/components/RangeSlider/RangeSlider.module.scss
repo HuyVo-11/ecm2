@@ -1,0 +1,102 @@
+@use '@/styles' as *;
+
+$handle-size: 12px;
+$touch-size: 24px;
+
+// A 12px circle in the middle of the larger area that takes the touches
+@mixin handle-shape {
+    width: $touch-size;
+    height: $touch-size;
+    border: 0;
+    background:
+        radial-gradient(
+            circle,
+            $white 3.5px,
+            $primary-500 4.5px 5.5px,
+            rgba($primary-500, 0) 6.5px
+        );
+    border-radius: $radius-full;
+    appearance: none;
+}
+
+// A ring around the circle, not around the whole slider
+@mixin handle-ring($color) {
+    outline: 2px solid $color;
+    outline-offset: -4px;
+}
+
+// Takes the pointer for both handles; they take the keyboard
+.slider {
+    position: relative;
+    height: $touch-size;
+    cursor: pointer;
+    touch-action: pan-y;
+}
+
+// Between the middles of the two handles at their outermost places
+.line {
+    position: absolute;
+    top: calc(50% - 1px);
+    right: calc($handle-size / 2);
+    left: calc($handle-size / 2);
+    height: 2px;
+    background: $gray-100;
+}
+
+.chosenPart {
+    position: absolute;
+    height: 100%;
+    background: $primary-500;
+}
+
+// Both lie on top of each other. Wider than the slider by the part of the touch area around the
+// circles, so that the circles line up with the ends of the line.
+.handle {
+    position: absolute;
+    top: 0;
+    left: calc(($handle-size - $touch-size) / 2);
+    width: calc(100% + $touch-size - $handle-size);
+    height: $touch-size;
+    background: none;
+    appearance: none;
+    pointer-events: none;
+
+    &::-webkit-slider-runnable-track {
+        height: $touch-size;
+        background: none;
+        appearance: none;
+    }
+
+    &::-moz-range-track {
+        height: $touch-size;
+        background: none;
+    }
+
+    &::-webkit-slider-thumb {
+        @include handle-shape;
+    }
+
+    &::-moz-range-thumb {
+        @include handle-shape;
+    }
+
+    &:focus-visible {
+        outline: none;
+    }
+
+    &.isHovered::-webkit-slider-thumb {
+        @include handle-ring($primary-300);
+    }
+
+    &.isHovered::-moz-range-thumb {
+        @include handle-ring($primary-300);
+    }
+
+    &:focus-visible::-webkit-slider-thumb {
+        @include handle-ring($secondary-700);
+    }
+
+    &:focus-visible::-moz-range-thumb {
+        @include handle-ring($secondary-700);
+    }
+}

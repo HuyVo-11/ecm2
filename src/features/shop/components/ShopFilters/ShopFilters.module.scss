@@ -1,0 +1,15 @@
+@use '@/styles' as *;
+
+.filters {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: $space-24;
+
+    @include tablet {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @include desktop {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

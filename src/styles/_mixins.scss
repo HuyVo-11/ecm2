@@ -3,6 +3,7 @@
 @use 'sass:math';
 @use 'breakpoints' as *;
 @use 'colors' as *;
+@use 'motion' as *;
 @use 'radius' as *;
 @use 'shadow' as *;
 @use 'spacing' as *;
@@ -46,6 +47,16 @@
     -webkit-box-orient: vertical;
 }
 
+// For screen readers only. The nearest positioned ancestor should be close to it.
+@mixin visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    white-space: nowrap;
+    clip-path: inset(50%);
+}
+
 // White box of every popup. The border is an outline drawn inside the edge, as in Figma, so it
 // takes no room from the content and no row background covers it.
 @mixin popup-surface($radius) {
@@ -69,6 +80,25 @@
 
     color: $gray-600;
     text-align: start;
+}
+
+// Content that can be replaced by what is loading: dimmed with the class `$state`, for example
+// `outdated('.isUpdating')`. On the element itself, so it fades both in and out.
+@mixin outdated($state) {
+    @media (prefers-reduced-motion: no-preference) {
+        transition: opacity $duration-fast $easing-standard;
+    }
+
+    &#{$state} {
+        opacity: 0.5;
+    }
+}
+
+// Only for devices that can hover: on touch screens a hover style stays after a tap
+@mixin hover-device {
+    @media (hover: hover) {
+        @content;
+    }
 }
 
 @mixin tablet {

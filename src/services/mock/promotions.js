@@ -6,6 +6,7 @@ import sideElectronics from '@/assets/home/side-electronics.jpg'
 import trueWirelessEarbuds from '@/assets/home/true-wireless-earbuds.png'
 import xbox from '@/assets/home/xbox.png'
 import xiaomiMi11 from '@/assets/home/xiaomi-mi-11.png'
+import appleWatch from '@/assets/products/apple-watch.jpg'
 
 const CURRENCY = 'USD'
 
@@ -35,6 +36,13 @@ export const BANNERS = {
         earbuds: {
             productId: 'xiaomi-true-wireless-earbuds',
             image: trueWirelessEarbuds,
+            price: 299,
+        },
+        // Sold in the banner itself, so it has the name of the product
+        watch: {
+            productId: 'apple-watch-series-7',
+            name: 'Apple Watch Series 7',
+            image: appleWatch,
             price: 299,
         },
         electronics: {

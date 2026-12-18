@@ -4,9 +4,9 @@ import { useTranslation } from 'react-i18next'
 
 import LoadState from '@/components/LoadState/LoadState'
 import MenuLink from '@/components/MenuLink/MenuLink'
-import { CATEGORY_PANEL_SWITCH_DELAY_MS } from '@/constants'
 import { getCategoryPath } from '@/utils/paths'
 
+import { CATEGORY_PANEL_SWITCH_DELAY_MS } from '../../constants'
 import { usePointedSlug } from '../../hooks/usePointedSlug'
 import CategoryPanel from '../CategoryPanel/CategoryPanel'
 

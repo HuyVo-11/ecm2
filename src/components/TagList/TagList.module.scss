@@ -1,0 +1,61 @@
+@use '@/styles' as *;
+
+// Hovered or chosen, on white
+@mixin chosen {
+    color: $primary-500;
+    background: $primary-50;
+    box-shadow: inset 0 0 0 1px $primary-500;
+}
+
+// Hovered or focused, on dark
+@mixin marked {
+    background: $gray-800;
+    box-shadow: inset 0 0 0 1px $white;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-8;
+}
+
+.tag {
+    display: block;
+    padding: $space-6 $space-12;
+
+    @include text(body-sm, 500);
+
+    border-radius: $radius-xs;
+
+    &.isOnLight {
+        color: $gray-900;
+        box-shadow: inset 0 0 0 1px $gray-100;
+
+        @include hover-device {
+            &:hover {
+                @include chosen;
+            }
+        }
+
+        &[aria-pressed='true'] {
+            @include chosen;
+        }
+    }
+
+    &.isOnDark {
+        color: $white;
+        box-shadow: inset 0 0 0 1px $gray-800;
+
+        @include hover-device {
+            &:hover {
+                @include marked;
+            }
+        }
+
+        &:focus-visible {
+            @include marked;
+
+            outline-color: $white;
+        }
+    }
+}
